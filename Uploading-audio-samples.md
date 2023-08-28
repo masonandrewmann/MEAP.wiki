@@ -64,4 +64,4 @@ mySample.setFreq((float) myChord_SAMPLERATE / (float) myChord_NUM_CELLS);
   return MonoOutput::from8Bit(mySample.next());
 ```
 
-- Refer to the MEAP_BasicSample example
+- Refer to the MEAP_BasicSample example for full code for playing back a single sample.
