@@ -13,11 +13,11 @@ _______________________
 
 
 
-The M.E.A.P. board is... a self-contained computer music prototyping device. It includes a microcontroller (a very basic computer) which can be programmed to generate audio in many ways. This class will focus on programming it in the Arduino environment using the Mozzi library, a collection of code which allows you to generate complex sounds on even the most basic microcontrollers (including the DAC-less Arduino UNO!). 
+**The M.E.A.P. board is**... a self-contained computer music prototyping device. It includes a microcontroller (a very basic computer) which can be programmed to generate audio in many ways. This class will focus on programming it in the Arduino environment using the Mozzi library, a collection of code which allows you to generate complex sounds on even the most basic microcontrollers (including the DAC-less Arduino UNO!). 
 
-The M.E.A.P. board is... NOT an instrument but more of a platform for developing digital instruments and performance systems. It won't make any sounds until you program it and tell it what kind of sounds you want it to create.
+**The M.E.A.P. board is**... NOT an instrument but more of a platform for developing digital instruments and performance systems. It won't make any sounds until you program it and tell it what kind of sounds you want it to create.
 
-The M.E.A.P. board... contains a basic interface for real-time interaction, including two knobs, 8 DIP switches and a breakout board with 8 capacitive touch pads. These controls can all be programmed to control anything within your computer music system. There is also circuitry to support some hardware hacking with 8 additional analog voltage inputs that with a little soldering can be wired to anything from additional knobs, sliders, pressure pads, light sensors or more. An I2C port is also available which can be used to connect more complex sensors.
+**The M.E.A.P. board**... contains a basic interface for real-time interaction, including two knobs, 8 DIP switches and a breakout board with 8 capacitive touch pads. These controls can all be programmed to control anything within your computer music system. There is also circuitry to support some hardware hacking with 8 additional analog voltage inputs that with a little soldering can be wired to anything from additional knobs, sliders, pressure pads, light sensors or more. An I2C port is also available which can be used to connect more complex sensors.
 
 ______
 
@@ -79,13 +79,13 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Place the M.E.A.P. board into programming mode. **NOTE: YOU WILL NEED TO DO THIS EVERY TIME YOU WANT TO UPLOAD A PROGRAM**
 
-a. Hold down the Reset button on the M.E.A.P. board
+  - Hold down the Reset button on the M.E.A.P. board
 
-b. While holding down the reset button press the Program button 
+  - While holding down the reset button press the Program button 
 
-c. Release the Reset button
+  - Release the Reset button
 
-d. Release the Program button
+  - Release the Program button
 
 - The M.E.A.P. board is now listening for the computer to send it a program
 
