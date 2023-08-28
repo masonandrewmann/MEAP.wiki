@@ -79,3 +79,9 @@ d. Release the Program button
 - The M.E.A.P. board is now listening for the computer to send it a program
 
 - In the Arduino IDE, press the upload button (right-pointing arrow in top left of window). It may take some time to compile and upload.
+
+- Once the console at the bottom of the Arduino window reads "Leaving... Hard resetting via RTS pin..." your program has finished uploading
+
+- Press and release the Reset button to exit programming mode
+
+- Turn up the volume knob and you should hear a sine tone from your M.E.A.P. board
