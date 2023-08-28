@@ -12,3 +12,9 @@ Upload audio to M.E.A.P. for playback and processing
 
 ## Time Events
 How to make events occur at specific points in time. Delays, sequencing etc.
+
+## Use oscillators
+Basics of getting sound out of digital oscillators
+
+## Control volume
+Basics of controlling volume, including weird datatype tricks!
