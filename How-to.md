@@ -10,4 +10,5 @@ The serial monitor is the M.E.A.P. board's most powerful debugging tool. It allo
 ## [Upload audio samples to M.E.A.P.](https://github.com/masonandrewmann/M.E.A.P./wiki/Uploading-audio-samples)
 Upload audio to M.E.A.P. for playback and processing
 
-## 
+## Time Events
+How to make events occur at specific points in time. Delays, sequencing etc.
