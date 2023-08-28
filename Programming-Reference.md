@@ -109,6 +109,17 @@ The function can be invoked, or called, from any number of places in the program
     int j = sum(i, 66);
 ```
 
+### Declaring a function
+Functions need to be created once within a program, in global scope (ie. not within setup() or loop() or any other function) and can then be used at any point in your code. 
+
+The required parts of a function definition are:
+  - The return type, which specifies the data type of the value that the function returns, or void if no value is returned.
+  - The function name, which must begin with a letter or underscore and can't contain spaces.
+  - The parameter list a comma-separated set of zero or more parameters that specify the type and optionally a local name by which the values may be accessed inside the function body, contained within a pair of parentheses following the function name.
+
+The body of the function is contained within curly brackets and contains one or more lines consisting of what the function actually does.
+A function's body typically ends with a **return** line. When the **return** line is reached, the function will immediately return whatever value is listed to the right of the word "return" and exit the function, even if there are more lines after the **return** line.
+
 
 ## Conditionals
 
