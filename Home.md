@@ -10,7 +10,7 @@ __________
 **P**.rototyping board
 
 _______________________
-[F.A.Q.](https://github.com/masonandrewmann/M.E.A.P./wiki/How-to)
+## [F.A.Q.](https://github.com/masonandrewmann/M.E.A.P./wiki/How-to)
 ________________
 
 
