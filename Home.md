@@ -26,3 +26,17 @@ ______
 - The board definitions are now downloaded and installed. INSTALLED appears when it is ready.
 
 The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also online guide [here](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/).)
+
+2. Install Mozzi library
+
+- Download and unzip Mozzi from https://github.com/sensorium/Mozzi (green "Code" button > Download ZIP)
+
+- In the Arduino IDE, go to File> Preferences
+
+- Look in the "Sketchbook location" field to see the working directory of the Arduino IDE on your system.
+
+- Go to this folder with your file browser (File Explorer / Finder). Inside it go to the folder “libraries”.
+
+- Copy the unzipped Mozzi-master folder to the libraries folder.
+
+- MAYBE MODIFY OUTPUT FILE FOR PT8211!!!!!!!!
