@@ -10,7 +10,11 @@ __________
 **P**.rototyping board
 
 _______________________
-## [F.A.Q.](https://github.com/masonandrewmann/M.E.A.P./wiki/How-to)
+## Resources
+
+### [F.A.Q.](https://github.com/masonandrewmann/M.E.A.P./wiki/How-to)
+
+### [Mozzi Library](https://sensorium.github.io/Mozzi/)
 ________________
 
 
