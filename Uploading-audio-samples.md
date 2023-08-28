@@ -7,6 +7,15 @@ The easiest way to upload audio samples to M.E.A.P. is to convert them to a form
 - Use Audacity to convert your sample to the correct format
   - Open sample in Audacity
   - Change your project sample rate to 16384Hz. In version 3.3.3 go to Audacity > Preferences and click on the Audio Settings sub-menu. Click on the Project Sample Rate menu and select Other...  In the text box to the right, type in 16384.
-  - Export your file in raw 8-bit PCM format
-    -ff
+  - Export your file in raw 8-bit PCM format. Click File > Export > Export Audio. Under file type menu, select "Other uncompressed files". Under header, choose "RAW (header-less)". And under Encoding, choose "Signed 8-bit PCM"
+  - Name your file with ".raw" extension. For example: "Cmaj7.raw"
+
+- locate "char2mozzi.py" script within Mozzi library
+  - navigate to your arduino libraries folder (where you originally installed your Mozzi library)
+  - navigate to Mozzi-master/extras/python and you should see the "char2mozzi.py" script
+  - copy your raw audio file into the same directory as the "char2mozzi.py" script
+
+- run the "char2mozzi.py" script
+  - to run this script you will need to have python installed on your computer. Most computers come with it but if not you can download it [here](https://www.python.org/downloads/)
+  
 
