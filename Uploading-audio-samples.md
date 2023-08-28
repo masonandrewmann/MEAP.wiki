@@ -58,3 +58,8 @@ Sample <myChord_NUM_CELLS, AUDIO_RATE> mySample(myChord_DATA);
 ```
 mySample.setFreq((float) myChord_SAMPLERATE / (float) myChord_NUM_CELLS); 
 ```
+
+- In updateAudio() you will need to fetch the next sample just as you do with oscillators. The following line will grab the next sample and send it to the DAC.
+```
+  return MonoOutput::from8Bit(mySample.next());
+```
