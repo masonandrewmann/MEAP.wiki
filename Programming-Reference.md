@@ -187,8 +187,78 @@ We can also implement a negative condition using the `!` operator
   `if a != b` check if `a` is NOT equal to `b` (returns true if a is not equal to b)
 ```
 
+The following is an if statement that compares two numbers.
+```
+int a = 10;
+int b = 20;
+int c;
+if (a < b){
+  c = 1;
+} else {
+  c = 2;
+}
+```
+
+If statements can have more that two cases using the elseif statement. The following example checks if a midi note number is a C4, E4, or G4 and if so attenuates the volume by an amount specific to each note, and otherwise sets the volume to maximum.
+```
+int midiNoteNum = 61;
+int volume;
+
+if (midiNoteNum == 60){
+  volume = 0.5;
+} else if (midiNoteNum == 64){
+  volume = 0.25;
+} else if (midiNoteNum == 67){
+  volume = 0.125
+} else {
+  volume = 1;
+}
+```
+
+You can also have a single if statement be conditional upon multiple cases using && (the and operator) or || (the or operator)
+```
+a && b evaluates as true only if both a and b are true
+a || b evaluates as true if either a or b are true
+```
+
+The following example checks if a midi note is within a certain range (in this case between C4 and B4) and mutes it if it isn't.
+```
+int midiNoteNum = 10;
+int volume;
+
+if (midiNoteNum >= 60 && midiNoteNum < 72){
+  volume = 1;
+} else {
+  volume = 0;
+}
+```
+
 
 ### Switch statements
+The switch statement can be thought of as a shorthand for else if statements checking equality of a single variable. In a switch statement you name the variable you are comparing and create several cases of values you want to compare it to. If it matches this value, the code within the case block will be executed. The "default" case is analogous to the "else" case from the if-else statement, and executes only if none of the other cases are true.
+
+The following block checks the value of the variable buttonNum. If it equals 0, the midiNoteNum variable is set to 60 (C4), if it equals 1 it is set to 62 (D4), if it equals 2 it is set to 64 (E4) and if it equals none of these, it is set to 72 (C5).
+```
+int buttonNum = 2;
+
+int midiNoteNum;
+
+switch(buttonNum){
+  case 0:
+    midiNoteNum = 60;
+    break;
+  case 1:
+    midiNoteNum = 62;
+    break;
+
+  case 2:
+    midiNoteNum = 64;
+    break;
+  default:
+    midiNoteNum = 72;
+}
+
+```
 
 
 
