@@ -36,6 +36,15 @@ myNewFrequency = myFrequency * 2;
 The first line takes the number 440 stores it in the variable "myFrequency". In the second line we then use the variable "myFrequency" which stores the value "440", multiply it by 2, giving us the result 880 and stores the result in the variable "myNewFrequency".
 
 
-## Data Types
+## Declarations and Data types
 
-## Declarations and Definitions
+If we were to run the above lines of code on their own, we would get an error. In C++ you need to declare (or create) your variables before they can be used. When you declare a variable you give it a name and specify what type of data it will contain. At the computer level, all data is stored as ones and zeros, and declaring a data type tells the computer how many bits (a single instance of either a one or a zero) to set aside and how it should interpret the data stored in them. Some common data types we might encounter are:
+
+    int - stores integers (whole numbers), without decimals, such as 123 or -123
+    double - stores floating point numbers, with decimals, such as 19.99 or -19.99
+    char - stores single characters, such as 'a' or 'B'. Char values are surrounded by single quotes
+    string - stores text, such as "Hello World". String values are surrounded by double quotes
+    bool - stores values with two states: true or false
+
+
+
