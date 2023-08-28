@@ -11,7 +11,7 @@ ______
 
 ## Getting started
 
-# 1. Preparing the Arduino IDE software for ESP32 Board
+### 1. Preparing the Arduino IDE software for ESP32 Board
 
 - Download the latest Arduino IDE software from https://www.arduino.cc/en/Main/Software 
 
@@ -27,7 +27,7 @@ ______
 
 The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also online guide [here](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/).)
 
-# 2. Install Mozzi library
+### 2. Install Mozzi library
 
 - Download and unzip Mozzi from https://github.com/sensorium/Mozzi (green "Code" button > Download ZIP)
 
