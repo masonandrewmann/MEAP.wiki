@@ -177,14 +177,14 @@ Conditional statements are often used alongside comparison operators, which retu
 
 ```
 The types of condition we can implement are the following
-*  `if a == b` equality 
-*  `if a < b` check if smaller
-*  `if a <= b` check if smaller or equal
-*  `if a > b` check if bigger
-*  `if a >= b` check if bigger or equal
+  `if a == b` equality (returns true if a is equal to b)
+  `if a < b` check if smaller (returns true if a is smaller than b)
+  `if a <= b` check if smaller or equal (returns true if a is equal to or smaller than b)
+  `if a > b` check if bigger (returns true if a is larger than b)
+  `if a >= b` check if bigger or equal (returns true if a is equal to or larger than b)
 
 We can also implement a negative condition using the `!` operator
-*  `if a != b` check if `a` is NOT equal to `b`
+  `if a != b` check if `a` is NOT equal to `b` (returns true if a is not equal to b)
 ```
 
 
