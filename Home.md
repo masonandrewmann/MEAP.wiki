@@ -40,3 +40,19 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 - Copy the unzipped Mozzi-master folder to the libraries folder.
 
 - MAYBE MODIFY OUTPUT FILE FOR PT8211!!!!!!!!
+
+### 3. MAYBE INSTALL USB DRIVER!!!!!
+
+### 4. Prepare M.E.A.P board and serial port for programming
+
+- Connect 9v power supply to M.E.A.P. board 
+
+- Ensure FTDI programmer board is in 3.3V mode (ATTACH PHOTO BELOW!!!!!)
+
+- Connect FTDI programmer board to FTDI header pins on M.E.A.P. board being sure the GND pins line up (ATTACH PHOTO BELOW!!!!)
+
+- Connect FTDI programmer board to computer using USB cable
+
+- Within Arduino IDE select Tools > Board > ESP32 Arduino > ESP32 Dev Module
+
+- With the USB cable plugged in, you can now select the serial port that the Arduino IDE uses to communicate with the board under Tools > Port. The port names can be cryptic and may change depending on your device so finding the correct port may involve some trial and error. One approach is to check the port menu with the USB cable unplugged and again with it plugged in to see which port was added. Once you think you have found the correct port, attempt to upload sample code as described below. If the upload doesn't work, you may need to try another port.
