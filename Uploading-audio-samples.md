@@ -40,4 +40,11 @@ The following example will read a file called "Cmaj7.raw" with a sample rate of 
 python char2mozzi.py Cmaj7.raw cmaj7.h myChord 16384
 ```
   
+## Using your sample
 
+- Copy your newly created .h file into the project folder of whatever program you want to use it in (ie. in the same directory as your .ino file)
+
+- Add a line to the top of your .ino file including your .h file. The following line is how I would do it for the example above, just replace "cmaj7" with the name of your file.
+```
+#include "cmaj7.h"
+```
