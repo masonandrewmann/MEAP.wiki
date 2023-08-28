@@ -26,6 +26,8 @@ The name we choose for a variable is completely arbitrary but must follow these 
     Names cannot contain whitespaces or special characters like !, #, %, etc.
     Reserved words (like C++ keywords, such as int) cannot be used as names
 
+It is recommended that most variable names begin with a lowercase letter and proceed in camel case, where the first letter of each subsequent word is capitalized, for example: myCoolVariable
+
 If we have created a variable, we can then store data in it using the assignment operator "=". The assignment operator will take whatever is on its right side and assign it to whatever is on the left side. From our oscillator pitch example above we might write the following lines of code:
 
 ```
@@ -70,3 +72,29 @@ int myNewFrequency = myFrequency * 2;
 ```
 
 These both work just fine, it is okay to declare variables without setting a value to them and it is also okay to set a value to them in the same line as declaring them. Just be aware that in the first case, we don't know what the value of the variable myFrequency is until we set it to 440. If we tried to access it before then, its value could be zero or it could be some random number that was stored in the same memory location the last time we ran a program. Always set a value to your variables before using them.
+
+
+## Functions
+
+
+## Conditionals
+
+### if/else statements
+
+### Switch statements
+
+### Arrays
+
+## Looping
+
+### for loops
+
+### while loops
+
+## Defining functions
+
+## Objects
+
+## Libraries
+
+##
