@@ -48,3 +48,9 @@ python char2mozzi.py Cmaj7.raw cmaj7.h myChord 16384
 ```
 #include "cmaj7.h"
 ```
+
+- The Mozzi class called Sample is how we use these samples in a program
+  - First, define your object in global scope. The following line will create an object called mySample that contains the data created above. Again, you will have to change this to match the sample name you created. For myChord_NUM_CELLS, replace "myChord" with whatever you chose as your tablename when you ran the python script. Do the same with myChord_DATA. mySample is the variable name which you will use to refer to this sample later in your code, choose whatever name you wish.
+```
+Sample <myChord_NUM_CELLS, AUDIO_RATE> mySample(myChord_DATA);
+```
