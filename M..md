@@ -1,5 +1,12 @@
 Welcome to the M.E.A.P. wiki!
 
+__________
+M.ason's
+E.SP32
+A.udio
+P.rototyping board
+_______________________
+
 
 
 The M.E.A.P. board is... a self-contained computer music prototyping device. It includes a microcontroller (a very basic computer) which can be programmed to generate audio in many ways. This class will focus on programming it in the Arduino environment using the Mozzi library, a collection of code which allows you to generate complex sounds on even the most basic microcontrollers (including the DAC-less Arduino UNO!). 
