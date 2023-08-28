@@ -22,6 +22,15 @@ The easiest way to upload audio samples to M.E.A.P. is to convert them to a form
 ```
 cd ~/Documents/Arduino/libraries/Mozzi-master/extras/python
 ```
+  - from this directory, run the python script with the following options
+
+#	Usage: 
+#	>>>char2mozzi.py <infile outfile tablename samplerate>
+#	
+#	@param infile		The file to convert, RAW(headerless) Signed 8 bit PCM.
+#	@param outfile	The file to save as output, a .h file containing a table for Mozzi.
+#	@param tablename	The name to give the table of converted data in the new file.
+#	@param samplerate	The samplerate the sound was recorded at.  Choose what make sense for you, if it's not a normal recorded sample.
 
   
 
