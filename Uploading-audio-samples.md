@@ -54,3 +54,7 @@ python char2mozzi.py Cmaj7.raw cmaj7.h myChord 16384
 ```
 Sample <myChord_NUM_CELLS, AUDIO_RATE> mySample(myChord_DATA);
 ```
+- In setup() you will want to set the playback speed of your sample. You can change this later if you want to pitch it. The following line will play the sample at the speed it was recorded.
+```
+mySample.setFreq((float) myChord_SAMPLERATE / (float) myChord_NUM_CELLS); 
+```
