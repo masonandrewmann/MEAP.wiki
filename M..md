@@ -1,13 +1,13 @@
 Welcome to the M.E.A.P. wiki!
 
 __________
-M.ason's
+**M.**ason's
 
-E.SP32
+**E.**SP32
 
-A.udio
+**A.**udio
 
-P.rototyping board
+**P.**rototyping board
 
 _______________________
 
