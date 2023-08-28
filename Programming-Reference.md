@@ -264,6 +264,10 @@ switch(buttonNum){
 
 ## Looping
 
+Loops are a very powerful programming tool. They allow **iterative operations** to be coded in a fast and efficient way making repeatable operations progress through your data. There are 2 main loops that we should know. The **FOR Loop** and the **WHILE Loop**
+
+
+
 ### for loops
 
 ### while loops
