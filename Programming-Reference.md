@@ -121,13 +121,46 @@ The body of the function is contained within curly brackets and contains one or 
 A function's body typically ends with a **return** line. When the **return** line is reached, the function will immediately return whatever value is listed to the right of the word "return" and exit the function, even if there are more lines after the **return** line.
 
 
+## Arrays
+
+Without going into too much detail, an array is a sequence of objects of the same type that can be accessed through a single variable name. If we think of a single variable as a box that we can put a piece of data in, then an array would be a box that contains several other boxes.
+
+Arrays are defined similarly to other variables with some slight additions. 
+  - Similar to regular variables, you must specify the data type that will be stored in the array
+  - Arrays follow the same naming rules as variables
+  - You must specify the size of your array (ie. how many pieces of data you want to store in the array) as follows:
+
+```
+    int myArray[10]; // this creates an array called "myArray" that stores 10 integers
+```
+  - If you want to define all the values of your array when you define it you list these values within curly brackets.
+
+```
+    int myArray[3] = {12, -3, 74}; // this creates an array called "myArray" that stores 3 integers and defines those integers
+```
+
+### Indexing
+Once an array has been created, the process of accessing members of the array to retrieve or replace them is called indexing and uses square brackets [].
+
+In C++ and many other programming languages, indexing begins with the number 0 instead of 1. The first member of our array is at index #0, the second is at index #1 etc.
+
+```
+    int myValue = myArray[0]; // this line grabs the value from array at index 0 and assigns it to the new variable myValue
+```
+
+```
+    myArray[1] = 20; // this line sets the value of myArray at index to 20, replacing whatever value was there before
+```
+
+
+ 
 ## Conditionals
 
 ### if/else statements
 
 ### Switch statements
 
-### Arrays
+
 
 ## Looping
 
