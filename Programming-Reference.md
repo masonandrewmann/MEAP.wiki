@@ -15,6 +15,24 @@ Within a line you could also perform math operations. C++ includes all operation
 9 / 2;
 ```
 
+### Comments
+Often you will want to write notes to yourself within your code that you don't want to be executed. We call these comments and there are two ways to designate them.
+
+In-line comments are designated with the syntax: "//"
+Any text following the two slashes will be tagged as a comment and will not be executed by the computer when you go to upload your program.
+
+You can also define multi-line comments with the pair of symbols "/*" which starts a comment, and "*/" which terminates a comment.
+
+```
+2 + 3; // adding two numbers together
+
+/* NOTE:
+the following line divides two numbers*/
+9 / 2;
+```
+
+
+
 ### Variables
 In most cases in computer programs, once we perform an operation we want to do something with the result. For example if we have a number representing the frequency of an oscillator, we may want to multiply that number by two to raise the oscillator's pitch by an octave. For the purposes of storing and retrieving data, we have variables. A variable is a piece of data that we store under a specific name to be used again later. It can be a number, a word (string), it can be a sequence of numbers (array) or many other things.
 
@@ -82,6 +100,13 @@ int sum(int a, int b)
 {
     return a + b;
 }
+```
+
+The function can be invoked, or called, from any number of places in the program. The values that are passed to the function are the arguments, whose types must be compatible with the parameter types in the function definition.
+
+```
+    int i = sum(10, 32);
+    int j = sum(i, 66);
 ```
 
 
