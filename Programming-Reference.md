@@ -8,7 +8,13 @@ C++ code consists of lines of code that execute sequentially. Every line MUST en
 myFunction();
 ```
 
-Within a line you could also perform math operations. C++ includes all operations you would find on a basic calculator such as addition, subtraction, multiplication
+Within a line you could also perform math operations. C++ includes all operations you would find on a basic calculator such as addition, subtraction, multiplication, division, etc.
+
+```
+2 + 3;
+9 / 2;
+```
+
 
 
 ## Data Types
