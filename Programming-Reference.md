@@ -4,9 +4,9 @@ C++ is a general purpose programming language that provides a good middle ground
 
 C++ code consists of lines of code that execute sequentially
 
-'''
-myFunction();
-'''
+
+`myFunction();`
+
 
 ## Data Types
 
