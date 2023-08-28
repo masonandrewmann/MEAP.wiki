@@ -21,7 +21,7 @@ Often you will want to write notes to yourself within your code that you don't w
 In-line comments are designated with the syntax: "//"
 Any text following the two slashes will be tagged as a comment and will not be executed by the computer when you go to upload your program.
 
-You can also define multi-line comments with the pair of symbols "/*" which starts a comment, and "*/" which terminates a comment.
+You can also define multi-line comments with the pair of symbols "/*" which starts a comment, and "*/" which terminates a comment. The following are two ways to comment what a line of code does. As your programs get more complex it becomes increasingly important to comment your code so you remember what each block is doing.
 
 ```
 2 + 3; // adding two numbers together
