@@ -17,5 +17,11 @@ The easiest way to upload audio samples to M.E.A.P. is to convert them to a form
 
 - run the "char2mozzi.py" script
   - to run this script you will need to have python installed on your computer. Most computers come with it but if not you can download it [here](https://www.python.org/downloads/)
+  - open up a command line interface program (Terminal on Mac, Command Prompt on Windows)
+  - navigate to the directory with "char2mozzi.py". On my Mac, the line that does it looks like this but your path may look a little different.
+```
+cd ~/Documents/Arduino/libraries/Mozzi-master/extras/python
+```
+
   
 
