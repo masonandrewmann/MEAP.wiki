@@ -7,7 +7,7 @@ __________
 
 **A.**udio
 
-**P.**rototyping board
+**P**rototyping board
 
 _______________________
 
