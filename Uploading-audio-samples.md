@@ -34,5 +34,10 @@ cd ~/Documents/Arduino/libraries/Mozzi-master/extras/python
 	@param samplerate	The samplerate the sound was recorded at.  Choose what make sense for you, if it's not a normal recorded sample.
 ```
 
+The following example will read a file called "Cmaj7.raw" with a sample rate of 16384Hz, and export it as a file called "cmaj7.h". The file will contain an array called "myChord_DATA[]" containing the data of your sample.
+
+```
+python char2mozzi.py Cmaj7.raw cmaj7.h myChord 16384
+```
   
 
