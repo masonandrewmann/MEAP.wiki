@@ -6,7 +6,6 @@ The M.E.A.P. board is... a self-contained computer music prototyping device. It 
 
 The M.E.A.P. board is... NOT an instrument but more of a platform for developing digital instruments and performance systems. It won't make any sounds until you program it and tell it what kind of sounds you want it to create.
 
-
 The M.E.A.P. board... contains a basic interface for real-time interaction, including two knobs, 8 DIP switches and a breakout board with 8 capacitive touch pads. These controls can all be programmed to control anything within your computer music system. There is also circuitry to support some hardware hacking with 8 additional analog voltage inputs that with a little soldering can be wired to anything from additional knobs, sliders, pressure pads, light sensors or more. An I2C port is also available which can be used to connect more complex sensors.
 
 ______
@@ -58,3 +57,25 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 - Within Arduino IDE select Tools > Board > ESP32 Arduino > ESP32 Dev Module
 
 - With the USB cable plugged in, you can now select the serial port that the Arduino IDE uses to communicate with the board under Tools > Port. The port names can be cryptic and may change depending on your device so finding the correct port may involve some trial and error. One approach is to check the port menu with the USB cable unplugged and again with it plugged in to see which port was added. Once you think you have found the correct port, attempt to upload sample code as described below. If the upload doesn't work, you may need to try another port.
+
+### 5. Upload an example program to the M.E.A.P. board
+
+- Download and unzip the M.E.A.P. code directory. 
+
+- Place this folder in a convenient place on your hard drive, we will be using it for the remainder of the semester.
+
+- Open the "Hardware_Test.ino" file within the examples folder using the Arduino IDE.
+
+- Place the M.E.A.P. board into programming mode. **NOTE: YOU WILL NEED TO DO THIS EVERY TIME YOU WANT TO UPLOAD A PROGRAM**
+
+a. Hold down the Reset button on the M.E.A.P. board
+
+b. While holding down the reset button press the Program button 
+
+c. Release the Reset button
+
+d. Release the Program button
+
+- The M.E.A.P. board is now listening for the computer to send it a program
+
+- In the Arduino IDE, press the upload button (right-pointing arrow in top left of window). It may take some time to compile and upload.
