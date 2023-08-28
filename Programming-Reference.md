@@ -173,6 +173,19 @@ if(buttonPressed){
 }
 ```
 
+Conditional statements are often used alongside comparison operators, which return a boolean true or false depending on the values compared.
+
+```
+The types of condition we can implement are the following
+*  `if a == b` equality 
+*  `if a < b` check if smaller
+*  `if a <= b` check if smaller or equal
+*  `if a > b` check if bigger
+*  `if a >= b` check if bigger or equal
+
+We can also implement a negative condition using the `!` operator
+*  `if a != b` check if `a` is NOT equal to `b`
+```
 
 
 ### Switch statements
