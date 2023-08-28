@@ -41,10 +41,32 @@ The first line takes the number 440 stores it in the variable "myFrequency". In 
 If we were to run the above lines of code on their own, we would get an error. In C++ you need to declare (or create) your variables before they can be used. When you declare a variable you give it a name and specify what type of data it will contain. At the computer level, all data is stored as ones and zeros, and declaring a data type tells the computer how many bits (a single instance of either a one or a zero) to set aside and how it should interpret the data stored in them. Some common data types we might encounter are:
 
     int - stores integers (whole numbers), without decimals, such as 123 or -123
-    double - stores floating point numbers, with decimals, such as 19.99 or -19.99
+    float - stores floating point numbers, with decimals, such as 19.99 or -19.99
     char - stores single characters, such as 'a' or 'B'. Char values are surrounded by single quotes
     string - stores text, such as "Hello World". String values are surrounded by double quotes
     bool - stores values with two states: true or false
 
+More detailed descriptions of the data types we will use with M.E.A.P. will follow in another document.
 
+The following line of code creates a variable named myVar that will store an integer number.
+```
+int myVar;
+```
 
+Going back to our frequency example there are two ways we can declare our variables.
+
+```
+int myFrequency;
+int myNewFrequency;
+myFrequency = 440;
+myNewFrequency = myFrequency * 2;
+```
+
+or
+
+```
+int myFrequency = 440;
+int myNewFrequency = myFrequency * 2;
+```
+
+These both work just fine, it is okay to declare variables without setting a value to them and it is also okay to set a value to them in the same line as declaring them. Just be aware that in the first case, we don't know what the value of the variable myFrequency is until we set it to 440. If we tried to access it before then, its value could be zero or it could be some random number that was stored in the same memory location the last time we ran a program. Always set a value to your variables before using them.
