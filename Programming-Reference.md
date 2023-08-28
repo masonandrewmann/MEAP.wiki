@@ -15,6 +15,18 @@ Within a line you could also perform math operations. C++ includes all operation
 9 / 2;
 ```
 
+### Variables
+In most cases in computer programs, once we perform an operation we want to do something with the result. For example if we have a number representing the frequency of an oscillator, we may want to multiply that number by two to raise the oscillator's pitch by an octave. For the purposes of storing and retrieving data, we have variables. A variable is a piece of data that we store under a specific name to be used again later. It can be a number, a word (string), it can be a sequence of numbers (array) or many other things.
+
+The name we choose for a variable is completely arbitrary but must follow these rules:
+
+    Names can contain letters, digits and underscores
+    Names must begin with a letter or an underscore (_)
+    Names are case sensitive (myVar and myvar are different variables)
+    Names cannot contain whitespaces or special characters like !, #, %, etc.
+    Reserved words (like C++ keywords, such as int) cannot be used as names
+ 
+
 
 
 ## Data Types
