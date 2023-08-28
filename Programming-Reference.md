@@ -25,8 +25,15 @@ The name we choose for a variable is completely arbitrary but must follow these 
     Names are case sensitive (myVar and myvar are different variables)
     Names cannot contain whitespaces or special characters like !, #, %, etc.
     Reserved words (like C++ keywords, such as int) cannot be used as names
- 
 
+If we have created a variable, we can then store data in it using the assignment operator "=". The assignment operator will take whatever is on its right side and assign it to whatever is on the left side. From our oscillator pitch example above we might write the following lines of code:
+
+```
+myFrequency = 440;
+myNewFrequency = myFrequency * 2;
+```
+ 
+The first line takes the number 440 stores it in the variable "myFrequency". In the second line we then use the variable "myFrequency" which stores the value "440", multiply it by 2, giving us the result 880 and stores the result in the variable "myNewFrequency".
 
 
 ## Data Types
