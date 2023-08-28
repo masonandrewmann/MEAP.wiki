@@ -42,4 +42,5 @@ NOTE: This function depends on the following variables to be defined globally. t
 
 ### void readPots()
 This function reads the two potentiometers on the side of the M.E.A.P. board. This function stores the values of these potentiometers in the array potVals[] which is an array of two integers that can be accessed through indexing. For example potVals[1] will retrieve the value of the second potentiometer. The value will vary between 0 when turned fully counterclockwise and 4095 when turned fully clockwise. 
+
 NOTE: This function depends on the following variables to be defined globally. potVals[]
