@@ -12,7 +12,7 @@ __________
 _______________________
 ## Resources
 
-### [M.E.A.P. F.A.Q.](https://github.com/masonandrewmann/M.E.A.P./wiki/How-to)
+### [Learning to use M.E.A.P.](https://github.com/masonandrewmann/M.E.A.P./wiki/How-to)
 
 ### [Mozzi Library](https://sensorium.github.io/Mozzi/)
 ________________
