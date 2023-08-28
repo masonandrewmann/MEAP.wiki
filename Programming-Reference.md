@@ -155,8 +155,25 @@ In C++ and many other programming languages, indexing begins with the number 0 i
 
  
 ## Conditionals
+Conditional statements are coding tools that perform a certain kind of check onto a variable, and then make a choice based on the result of this inspection. 
 
-### if/else statements
+### if-else statements
+The most popular conditional statement is the **if-else condition**. In a nutshell, the program will check if something meets the condition, if yes, a defined action is performed. If not then a different action is taken, or perhaps no action at all. The simplest way to use an if-else is to check the state of a boolean (a variable that contains either the value _true_ or the value _false_). 
+
+The following example creates a boolean variable that represents the state of a button. The if statement checks whether this variable is true or false. If it is true (perhaps representing that the button is pressed) it sets a variable called volume to 1, however if it is false (perhaps representing that the button is not pressed) it sets the volume variable to zero. This is the basic logic of how we could use a button to trigger a note.
+
+```
+bool buttonPressed = false;
+int volume;
+
+if(buttonPressed){
+  volume = 1;
+} else {
+  volume = 0;
+}
+```
+
+
 
 ### Switch statements
 
