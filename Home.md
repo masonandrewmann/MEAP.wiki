@@ -7,7 +7,7 @@ The M.E.A.P. board is... a self-contained computer music prototyping device. It 
 The M.E.A.P. board is... NOT an instrument but more of a platform for developing digital instruments and performance systems. It won't make any sounds until you program it and tell it what kind of sounds you want it to create.
 
 
-
+The M.E.A.P. board... contains a basic interface for real-time interaction, including two knobs, 8 DIP switches and a breakout board with 8 capacitive touch pads. These controls can all be programmed to control anything within your computer music system. There is also circuitry to support some hardware hacking with 8 additional analog voltage inputs that with a little soldering can be wired to anything from additional knobs, sliders, pressure pads, light sensors or more. An I2C port is also available which can be used to connect more complex sensors.
 
 ______
 
