@@ -2,7 +2,11 @@ C++ is a general purpose programming language that provides a good middle ground
 
 ## Basic Syntax
 
-C++ code is broken up into 
+C++ code consists of lines of code that execute sequentially
+
+'''
+myFunction();
+'''
 
 ## Data Types
 
