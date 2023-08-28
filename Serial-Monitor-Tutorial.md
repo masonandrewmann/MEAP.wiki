@@ -20,4 +20,6 @@ If you have code that is already printing to the Serial Monitor (such as the Har
 
 - Serial.println("Hello world!"); will print the phrase "Hello world!" followed by a line break to the serial port whenever this line is run. If you want to print different text simply replace the text within the quotation marks. 
 
-- You can also use this function to print the state of a variable. In this case remove the quotation marks and type the variable's name within the parentheses instead. The function will print whatever data the variable contains to the serial monitor.  For example if you have a variable named decayTime that you have assigned the value 500 to, the line Serial.println(decayTime); will print the number "500: to the serial port 
+- You can also use this function to print the state of a variable. In this case remove the quotation marks and type the variable's name within the parentheses instead. The function will print whatever data the variable contains to the serial monitor.  For example if you have a variable named decayTime that you have assigned the value 500 to, the line Serial.println(decayTime); will print the number "500" to the serial port 
+
+- Serial.print(); functions exactly the same as Serial.println(); except that it doesn't print a line break at the end of your message, allowing you to print multiple messages to one line using subsequent Serial.print(); calls.
