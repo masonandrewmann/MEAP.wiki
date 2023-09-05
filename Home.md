@@ -62,6 +62,8 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Find the line that says "#define ESP32_AUDIO_OUT_MODE INTERNAL_DAC" and modify it to say "#define ESP32_AUDIO_OUT_MODE PT8211_DAC"
 
+- Find the line that says "#define ESP32_I2S_DATA_PIN 33" and modify it to say "#define ESP32_I2S_DATA_PIN 19"
+
 - Save and close this file
 
 ### 3. Install Mulitplexer library
