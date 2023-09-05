@@ -71,11 +71,12 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Connect 9v power supply to M.E.A.P. board 
 
-- Ensure FTDI programmer board is in 3.3V mode (ATTACH PHOTO BELOW!!!!!)
-
-- Connect FTDI programmer board to FTDI header pins on M.E.A.P. board being sure the GND pins line up.
+- Ensure FTDI programmer board is in 3.3V mode 
 ![ftdi_3](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/92c989b7-9862-4fab-939d-e24cca131134)
- 
+
+- 
+![ftdi](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/ea869d8e-3e07-486d-bcbd-c2166b377ed8)
+Connect FTDI programmer board to FTDI header pins on M.E.A.P. board being sure the GND pins line up.
 
 
 - Connect FTDI programmer board to computer using USB cable
@@ -111,3 +112,5 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 - Press and release the Reset button to exit programming mode
 
 - Turn up the volume knob and you should hear a sine tone from your M.E.A.P. board
+
+- Open the [serial monitor](https://github.com/masonandrewmann/M.E.A.P./wiki/Serial-Monitor-Tutorial) in your arduino window and you should see printouts when you move switches or press touch pads
