@@ -34,7 +34,7 @@ ______
 
 - Download the latest Arduino IDE software from https://www.arduino.cc/en/Main/Software 
 
-- Start the Arduino IDE software and go to File > Preferences
+- Start the Arduino IDE software and open its preferences: (go to File > Preferences on Windows or Aduino > Preferences on Mac)
 
 - In the Additional Boards Manager URLs field, enter (or copy-paste): https://dl.espressif.com/dl/package_esp32_index.json and click OK.
 
