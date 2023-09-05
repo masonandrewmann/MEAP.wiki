@@ -74,7 +74,9 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 - Ensure FTDI programmer board is in 3.3V mode (ATTACH PHOTO BELOW!!!!!)
 
 - Connect FTDI programmer board to FTDI header pins on M.E.A.P. board being sure the GND pins line up.
-[[photos/ftdi_3.jpg]]
+![ftdi_3](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/92c989b7-9862-4fab-939d-e24cca131134)
+ 
+
 
 - Connect FTDI programmer board to computer using USB cable
 
