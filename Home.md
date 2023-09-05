@@ -54,7 +54,7 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Look in the "Sketchbook location" field to see the working directory of the Arduino IDE on your system.
 
-- Go to this folder with your file browser (File Explorer / Finder). Inside it go to the folder “libraries”.
+- Navigate to this folder with your file browser (File Explorer / Finder). Inside it, enter the folder “libraries”.
 
 - Copy the unzipped Mozzi-master folder to the libraries folder.
 
