@@ -118,7 +118,7 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Once the console at the bottom of the Arduino window reads "Leaving... Hard resetting via RTS pin..." your program has finished uploading
 
-- Press and release the Reset button to exit programming mode
+- Press and release the Reset button on the M.E.A.P. board to exit programming mode
 
 - Turn up the volume knob and you should hear a sine tone from your M.E.A.P. board
 
