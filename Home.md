@@ -60,7 +60,7 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Within Mozzi-master folder locate the file called "AudioConfigESP32.h" and open it with a text editor
 
-- Find the line that begins with "#define ESP32_AUDIO_OUT_MODE" and modify it to say "#define ESP32_AUDIO_OUT_MODE PT8211_DAC"
+- Find the line that says "#define ESP32_AUDIO_OUT_MODE INTERNAL_DAC" and modify it to say "#define ESP32_AUDIO_OUT_MODE PT8211_DAC"
 
 - Save and close this file
 
