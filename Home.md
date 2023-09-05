@@ -86,11 +86,11 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 ### 5. Upload an example program to the M.E.A.P. board
 
-- Download and unzip the [M.E.A.P. code directory](https://github.com/masonandrewmann/M.E.A.P.) 
+- Download and unzip the [M.E.A.P. code repository](https://github.com/masonandrewmann/M.E.A.P.) 
 
 - Place this folder in a convenient place on your hard drive, we will be using it for the remainder of the semester.
 
-- Open the "Hardware_Test.ino" file within the examples folder using the Arduino IDE.
+- Open the "Hardware_Test.ino" file within the examples folder of the M.E.A.P. code repository using the Arduino IDE.
 
 - Place the M.E.A.P. board into programming mode. **NOTE: YOU WILL NEED TO DO THIS EVERY TIME YOU WANT TO UPLOAD A PROGRAM**
 
