@@ -64,6 +64,16 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Save and close this file
 
+### 3. Install Mulitplexer library
+
+- In Arduino IDE go to Tools > Manage Libraries...
+
+- Type "Analog-Digital Multiplexers" into the search bar and press enter
+
+- The only result should be Analog-Digital Multiplexers by Stefano Chizzolini. Press "Install" and wait for installation to complete
+
+
+
 
 ### 3. MAYBE INSTALL USB DRIVER!!!!! ignore for now!
 
