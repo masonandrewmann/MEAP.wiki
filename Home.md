@@ -123,4 +123,4 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 ![touch](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/240fd673-28ea-40eb-a094-437d5f4f1ecb)
 
 
-- Open the [serial monitor](https://github.com/masonandrewmann/M.E.A.P./wiki/Serial-Monitor-Tutorial) in your arduino window and you should see printouts when you move switches or press touch pads
+- BONUS: Open the [serial monitor](https://github.com/masonandrewmann/M.E.A.P./wiki/Serial-Monitor-Tutorial) in your arduino window and you should see printouts when you move switches or press touch pads
