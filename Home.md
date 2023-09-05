@@ -74,11 +74,6 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - The only result should be Analog-Digital Multiplexers by Stefano Chizzolini. Press "Install" and wait for installation to complete
 
-
-
-
-### 3. MAYBE INSTALL USB DRIVER!!!!! ignore for now!
-
 ### 4. Prepare M.E.A.P board and serial port for programming
 
 - Connect 9v power supply to M.E.A.P. board 
