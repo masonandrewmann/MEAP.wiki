@@ -58,9 +58,14 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - Copy the unzipped Mozzi-master folder to the libraries folder.
 
-- MAYBE MODIFY OUTPUT FILE FOR PT8211!!!!!!!!
+- Within Mozzi-master folder locate the file called "AudioConfigESP32.h" and open it with a text editor
 
-### 3. MAYBE INSTALL USB DRIVER!!!!!
+- Find the line that begins with "#define ESP32_AUDIO_OUT_MODE" and modify it to say "#define ESP32_AUDIO_OUT_MODE PT8211_DAC"
+
+- Save and close this file
+
+
+### 3. MAYBE INSTALL USB DRIVER!!!!! 
 
 ### 4. Prepare M.E.A.P board and serial port for programming
 
