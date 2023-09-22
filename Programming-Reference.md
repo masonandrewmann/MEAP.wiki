@@ -270,6 +270,27 @@ Loops are a very powerful programming tool. They allow **iterative operations** 
 
 ### for loops
 
+For loops are used when you know how many times you want this block of code to execute. A common usage is defining a looping variable in the initialization, setting a maximum value for that variable in the boolean expression section and incrementing it in the update section. For example, you may create a looping variable called "i", set its initial value to zero, its maximum to eight and increment it by one each time through the loop. In this case, the loop will repeat exactly eight times with the variable "i" taking on the value "0" in the first loop, "1" in the second loop, and increasing up to "7" in the final loop.
+
+```
+for(intialization; boolean expression; update){
+ //statements
+} //end for loop
+
+```
+
+Example:
+
+Assuming we have a function that will play a note from a C major scale when given the number of the degree you want to play. The following will sequentially play each note going up one octave of the scale with 1000ms of rest between notes. (Note that in actuality the delaying process will be a little more complicated, this is just to demonstrate how the loop works)
+
+```
+for(int i = 0; i < 8; i++){
+ playScaleDegree(i)
+ delay(1000);
+} //end for loop
+
+```
+
 ### while loops
 
 ## Defining functions
