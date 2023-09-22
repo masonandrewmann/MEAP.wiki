@@ -270,14 +270,20 @@ Loops are a very powerful programming tool. They allow **iterative operations** 
 
 ### for loops
 
-For loops are used when you know how many times you want this block of code to execute. A common usage is defining a looping variable in the initialization, setting a maximum value for that variable in the boolean expression section and incrementing it in the update section. For example, you may create a looping variable called "i", set its initial value to zero, its maximum to eight and increment it by one each time through the loop. In this case, the loop will repeat exactly eight times with the variable "i" taking on the value "0" in the first loop, "1" in the second loop, and increasing up to "7" in the final loop.
-
+For loops are used when you know how many times you want this block of code to execute. 
 ```
 for(intialization; boolean expression; update){
  //statements
 } //end for loop
 
 ```
+"Initialization" is the creation of a variable which will be used to keep track of looping. This gets run just once, when your code first enters the loop.
+The "boolean expression" is a condition which is checked each time through the loop. If the condition is true, the loop will execute another time, but if it is false, your code will exit the loop and continue to the rest of your program. 
+The "update" is an expression which runs once after each pass through the loop.
+
+A common usage is defining a looping variable in the initialization, setting a maximum value for that variable in the boolean expression section and incrementing it in the update section. For example, you may create a looping variable called "i", set its initial value to zero, its maximum to eight and increment it by one each time through the loop. In this case, the loop will repeat exactly eight times with the variable "i" taking on the value "0" in the first loop, "1" in the second loop, and increasing up to "7" in the final loop.
+
+
 
 Example:
 
