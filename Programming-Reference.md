@@ -293,6 +293,23 @@ for(int i = 0; i < 8; i++){
 
 ### while loops
 
+While loops are a more general case of loop and aren't used as often as for loops. In their structure you only define a boolean condition. The loop will continue executing as long as that condition is met. You use these when you don't already know how many times you want the loop to execute.
+
+Example: Random melody generator
+
+A musical example of a while loop could be in the case of a random melody generator. Maybe you want to generate a melody of arbitrary length that ends whenever you first encounter a C3. Assume a function generateNote() which will randomly generate a note and refer to it by its MIDI note number.
+
+```
+int myNote = 62; // our first note is D3 (MIDI note number 62)
+while(myNote != 60){ // loop will continue to execute so long as myNote is not equal to 60, which is the MIDI note number for C3
+  myNote = generateNote();
+  playMidiNote(myNote); // this line assumes a function that will play a note given its MIDI note number
+}
+```
+
+
+
+
 ## Defining functions
 
 ## Objects
