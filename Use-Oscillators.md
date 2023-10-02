@@ -12,12 +12,10 @@ In this section you can also include any wavetables you plan on using. You can f
 #include <tables/sin8192_int8.h> // loads sine wavetable
 ```
 
-After your includes, your control rate gets set. This is the number of times per second the updateControl() function executes. The default value is 64, but you can set it to any number here. It is recommended to set it to a power of 2.
+After your includes, your control rate gets set. This is the number of times per second the updateControl() function executes. The default value is 64, but you can set it to any number here. It is recommended to set it to a power of 2. You also need the line ``using namespace admux`` which establishes communication with the Mux library
 
 ```
-#include <MozziGuts.h>
-#include <Mux.h>
-#include <Oscil.h>
+#define CONTROL_RATE 64 // Hz, powers of 2 are most reliable
 ```
 
 Next we need to create an oscillator object using this template ``Oscil<table_size, update_rate> osc1(table_data) ``.
