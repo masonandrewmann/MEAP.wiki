@@ -21,7 +21,9 @@ After your includes, your control rate gets set. This is the number of times per
 ```
 
 Next we need to create an oscillator object using this template ``Oscil<table_size, update_rate> osc1(table_data) ``.
-Table size is the number of samples in your wavetable. In our case the wavetable sin8192_int8.h has ``8192`` samples. This Oscil will be operating as an audio generator, so the update rate will be ``AUDIO_RATE`` (the sampling rate of M.E.A.P.)
+Table size is the number of samples in your wavetable. In our case the wavetable sin8192_int8.h has ``8192`` samples. 
+This Oscil will be operating as an audio generator, so the update rate will be ``AUDIO_RATE`` (the sampling rate of M.E.A.P.)
+The table_data is an array which you can find the name of in the table file included at the top of the sketch. If you look in Mozzi-master/tables/sin2048_int8.h, you’ll find ``SIN2048_DATA``.
 
 ```
 
