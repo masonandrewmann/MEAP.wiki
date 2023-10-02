@@ -26,5 +26,7 @@ This Oscil will be operating as an audio generator, so the update rate will be `
 The table_data is an array which you can find the name of in the table file included at the top of the sketch. If you look in Mozzi-master/tables/sin2048_int8.h, you’ll find ``SIN2048_DATA``.
 
 ```
+Oscil<SIN8192_NUM_CELLS, AUDIO_RATE> mySine(SIN8192_DATA);
+
 
 ```
