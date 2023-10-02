@@ -63,3 +63,46 @@ void loop(){
 ```
 
 This is where the sound actually gets synthesised, running as fast as possible to fill the output buffer which gets steadily emptied at Mozzi’s audio rate. For this reason, it’s usually best to avoid placing any other code in loop().
+
+It’s important to design a sketch with efficiency in mind in terms of what can be processed in updateAudio(), updateControl() and setup(). Keep updateAudio() lean, put slow changing values in updateControl(), and pre-calculate as much as possible in setup(). Control values which directly modify audio synthesis can be efficiently interpolated with a Line object in updateAudio() if necessary.
+
+Here's the whole sketch:
+
+#include <MozziGuts.h>
+#include <Oscil.h>
+#include <mozzi_rand.h>
+#include <mozzi_midi.h>
+#include <Mux.h>
+#include <SPI.h>
+#include <tables/sin8192_int8.h> // loads sine wavetable
+
+#define CONTROL_RATE 64 // Hz, powers of 2 are most reliable
+
+using namespace admux;
+
+Oscil<SIN8192_NUM_CELLS, AUDIO_RATE> mySine(SIN8192_DATA);
+
+void setup(){
+  pinMode(34, INPUT);
+  startMozzi();
+  mySine.setFreq(440); //set frequency of sine oscillator
+}
+
+
+void loop(){
+  audioHook();
+}
+
+
+void updateControl(){
+  readDip(); // reads DIP switch65es
+  readTouch(); // reads capacitive touch pads
+  readPots(); // reads potentiometers
+  mySine.setFreq((float)map(potVals[0], 0, 4095, 100, 500));
+//  Serial.println(potVals[0]);
+}
+
+
+int updateAudio(){
+  return MonoOutput::from8Bit(mySine.next());
+}
