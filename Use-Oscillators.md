@@ -53,3 +53,13 @@ int updateAudio(){
   return MonoOutput::from8Bit(mySine.next());
 }
 ```
+
+Finally, audioHook() goes in Arduino’s loop().
+
+```
+void loop(){
+	audioHook();
+}
+```
+
+This is where the sound actually gets synthesised, running as fast as possible to fill the output buffer which gets steadily emptied at Mozzi’s audio rate. For this reason, it’s usually best to avoid placing any other code in loop().
