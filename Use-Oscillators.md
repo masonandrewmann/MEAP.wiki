@@ -1,1 +1,21 @@
-First ``#include <MozziGuts.h>``
+The first part of your code is your ``#include`` statements. This tells your sketch what libraries, wavetables or additional files you will be using for your sketch. You will always include MozziGuts.h, which contains the core of the Mozzi library, and Mux.h which controls some hardware that allows you to read your DIP switches and touch keyboard. If you want to use certain Mozzi functions you will often need to include their .h files here. For example, if you want to use Mozzi oscillators you need to include Oscil.h too.
+
+```
+#include <MozziGuts.h>
+#include <Mux.h>
+#include <Oscil.h>
+```
+
+In this section you can also include any wavetables you plan on using. You can find all your wavetable options in libraries > Mozzi-master > tables.
+
+```
+#include <tables/sin8192_int8.h> // loads sine wavetable
+```
+
+After your includes, your control rate gets set. This is the number of times per second the updateControl() function executes. The default value is 64, but you can set it to any number here. It is recommended to set it to a power of 2.
+
+```
+#include <MozziGuts.h>
+#include <Mux.h>
+#include <Oscil.h>
+```
