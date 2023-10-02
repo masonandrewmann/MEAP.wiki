@@ -45,3 +45,13 @@ mySine.setFreq(440);
 ```
 
 The next parts of the sketch are updateControl() and updateAudio(), which are both required. In this example the frequency has already been set and the oscillator just needs to be run in updateAudio(), using the Oscil’s next() method which returns a signed 8 bit value from the oscillator’s wavetable. The int return value of updateAudio() must be in the range -244 to 243 when using the ``MonoOutput::from8Bit()`` function.
+
+```
+void updateControl(){
+	// no controls being changed
+}
+
+int updateAudio(){
+  return MonoOutput::from8Bit(mySine.next());
+}
+```
