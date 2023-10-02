@@ -19,3 +19,10 @@ After your includes, your control rate gets set. This is the number of times per
 #include <Mux.h>
 #include <Oscil.h>
 ```
+
+Next we need to create an oscillator object using this template ``Oscil<table_size, update_rate> osc1(table_data) ``
+
+
+```
+
+```
