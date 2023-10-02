@@ -11,7 +11,7 @@ Understand the functions and general coding structure that will be common to all
 ## [Use the Serial Monitor](https://github.com/masonandrewmann/M.E.A.P./wiki/Serial-Monitor-Tutorial)
 The serial monitor is the M.E.A.P. board's most powerful debugging tool. It allows the board to send messages to a computer. We can use these messages to get a glimpse into the state of the program running within the board. We can use it to read the state of variables, see whether a button has been pressed, monitor the state of running algorithms and much more.
 
-## Use Oscillators
+## [Use Oscillators](https://github.com/masonandrewmann/M.E.A.P./wiki/Use-Oscillators)
 Basics of getting sound out of digital oscillators
 
 ## Control Volume
