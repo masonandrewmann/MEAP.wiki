@@ -20,8 +20,8 @@ After your includes, your control rate gets set. This is the number of times per
 #include <Oscil.h>
 ```
 
-Next we need to create an oscillator object using this template ``Oscil<table_size, update_rate> osc1(table_data) ``
-
+Next we need to create an oscillator object using this template ``Oscil<table_size, update_rate> osc1(table_data) ``.
+Table size is the number of samples in your wavetable. In our case the wavetable sin8192_int8.h has ``8192`` samples. This Oscil will be operating as an audio generator, so the update rate will be ``AUDIO_RATE`` (the sampling rate of M.E.A.P.)
 
 ```
 
