@@ -68,6 +68,7 @@ It’s important to design a sketch with efficiency in mind in terms of what can
 
 Here's the whole sketch:
 
+```
 #include <MozziGuts.h>
 #include <Oscil.h>
 #include <mozzi_rand.h>
@@ -106,3 +107,4 @@ void updateControl(){
 int updateAudio(){
   return MonoOutput::from8Bit(mySine.next());
 }
+```
