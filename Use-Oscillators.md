@@ -28,5 +28,20 @@ The table_data is an array which you can find the name of in the table file incl
 ```
 Oscil<SIN8192_NUM_CELLS, AUDIO_RATE> mySine(SIN8192_DATA);
 
+```
+
+Now to the program functions. In Arduino’s setup() routine goes:
 
 ```
+startMozzi(CONTROL_RATE);
+```
+
+This sets up one timer to call updateControl() at the rate chosen and another timer which works behind the scenes to send audio samples to the output pin at the fixed rate of 32768 Hz.
+
+The oscillator frequency can be set in a range of ways, but we’ll use an integer:
+
+```
+mySine.setFreq(440);
+```
+
+The next parts of the sketch are updateControl() and updateAudio(), which are both required. In this example the frequency has already been set and the oscillator just needs to be run in updateAudio(), using the Oscil’s next() method which returns a signed 8 bit value from the oscillator’s wavetable. The int return value of updateAudio() must be in the range -244 to 243 when using the ``MonoOutput::from8Bit()`` function.
