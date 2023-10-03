@@ -14,7 +14,7 @@ The serial monitor is the M.E.A.P. board's most powerful debugging tool. It allo
 ## [Use Oscillators](https://github.com/masonandrewmann/M.E.A.P./wiki/Use-Oscillators)
 Basics of getting sound out of digital oscillators
 
-## Control Volume
+## [Control Volume](https://github.com/masonandrewmann/M.E.A.P./wiki/Control-Volume)
 Basics of controlling volume, including weird datatype tricks!
 
 ## [Upload audio samples to M.E.A.P.](https://github.com/masonandrewmann/M.E.A.P./wiki/Uploading-audio-samples)
