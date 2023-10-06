@@ -11,16 +11,14 @@ The process for setting this up is as follows:
 
 
 ```
-# include <MozziGuts.h>
+#include <MozziGuts.h>
 #include <mozzi_rand.h>
 
 void setup() {
-Serial.begin(115200);
-
 randomSeed(10); // this line will generate a random seed for the ESP32 random function
 
 xorshiftSeed((long)random(1000));  // this line generates a random number using ESP32's random function and uses it as a seed for Mozzi's random algorithm
 
-Serial.println(xorshift96()); // this will generate one true random number
+Serial.println(xorshift96()); // this will generate one true random number and print it to the serial monitor
 }
 ```
