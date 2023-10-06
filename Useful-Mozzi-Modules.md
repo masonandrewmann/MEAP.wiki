@@ -3,7 +3,7 @@ MOZZI Libaray Includes
 
 
 
-### (Oscillator)[https://sensorium.github.io/Mozzi/doc/html/class_oscil.html]
+### [Oscillator](https://sensorium.github.io/Mozzi/doc/html/class_oscil.html)
 A wavetable oscillator to generate an audio or control signal.
 ```
 #include <Osc.h>
@@ -11,7 +11,7 @@ A wavetable oscillator to generate an audio or control signal.
 
 
 
-### (ADSR Envelope)[https://sensorium.github.io/Mozzi/doc/html/class_a_d_s_r.html]
+### [ADSR Envelope](https://sensorium.github.io/Mozzi/doc/html/class_a_d_s_r.html)
 A simple ADSR envelope generator.
 
 This implementation has separate update() and next() methods, where next() interpolates values between each update(). The "normal" way to use this would be with update() in updateControl(), where it calculates a new internal state each control step, and then next() is in updateAudio(), called much more often, where it interpolates between the control values. This also allows the ADSR updates to be made even more sparsely if desired, eg. every 3rd control update. 
@@ -22,7 +22,7 @@ This implementation has separate update() and next() methods, where next() inter
 
 
 
-### (Audio Delay)[https://sensorium.github.io/Mozzi/doc/html/class_audio_delay.html]
+### [Audio Delay](https://sensorium.github.io/Mozzi/doc/html/class_audio_delay.html)
 
 Audio delay line for comb filter, flange, chorus or short echo effects.
 
@@ -33,7 +33,7 @@ Audio delay line for comb filter, flange, chorus or short echo effects.
 
 
 
-### (Audio Delay Feedback)[https://sensorium.github.io/Mozzi/doc/html/class_audio_delay_feedback.html]
+### [Audio Delay Feedback](https://sensorium.github.io/Mozzi/doc/html/class_audio_delay_feedback.html)
 
 Audio delay line with feedback for comb filter, flange, chorus and short echo effects. 
 
@@ -44,7 +44,7 @@ Audio delay line with feedback for comb filter, flange, chorus and short echo ef
 
 
 
-### (Control Delay[)https://sensorium.github.io/Mozzi/doc/html/class_control_delay.html]
+### [Control Delay](https://sensorium.github.io/Mozzi/doc/html/class_control_delay.html)
 
 Control-rate delay line for delaying control signals. 
 
@@ -56,7 +56,7 @@ For example, this could be used to produce echo-like effects using multiple inst
 
 
 
-### (Event Delay)[https://sensorium.github.io/Mozzi/doc/html/class_event_delay.html]
+### [Event Delay](https://sensorium.github.io/Mozzi/doc/html/class_event_delay.html)
 
 A non-blocking replacement for Arduino's delay() function.
 
@@ -70,7 +70,7 @@ Alternatively, start(milliseconds) will call set() and start() together.
 
 
 
-### (Exponential Attack Decay Envelope)[https://sensorium.github.io/Mozzi/doc/html/class_ead.html]
+### [Exponential Attack Decay Envelope](https://sensorium.github.io/Mozzi/doc/html/class_ead.html)
 
 This produces a natural sounding envelope. It calculates a new value each time next() is called, which can be mapped to other parameters to change the amplitude or timbre of a sound. (Note: currently does not work at audio rate, only control rate)
 
@@ -79,7 +79,7 @@ This produces a natural sounding envelope. It calculates a new value each time n
 ```
 
 
-### (Line)[https://sensorium.github.io/Mozzi/doc/html/class_line.html]
+### [Line](https://sensorium.github.io/Mozzi/doc/html/class_line.html)
 
 For linear changes with a minimum of calculation at each step.
 
@@ -92,7 +92,7 @@ For instance, you can use Line to make an oscillator glide from one frequency to
 
 
 
-### (Multi Resonant Filter)[https://sensorium.github.io/Mozzi/doc/html/class_multi_resonant_filter.html]
+### [Multi Resonant Filter](https://sensorium.github.io/Mozzi/doc/html/class_multi_resonant_filter.html)
 
 A generic filter for audio signals that can produce lowpass, highpass, bandpass and notch outputs at runtime.
 
@@ -103,7 +103,7 @@ Behaves like ResonantFilter for setting the resonance and cutoff frequency. Like
 ```
 
 
-### (Sample)[https://sensorium.github.io/Mozzi/doc/html/class_sample.html]
+### [Sample](https://sensorium.github.io/Mozzi/doc/html/class_sample.html)
 
 Sample is like Oscil, it plays a wavetable.
 
@@ -115,7 +115,7 @@ However, Sample can be set to play once through only, with variable start and en
 
 
 
-### (Smooth)[https://sensorium.github.io/Mozzi/doc/html/class_smooth.html]
+### [Smooth](https://sensorium.github.io/Mozzi/doc/html/class_smooth.html)
 
 A simple infinite impulse response low pass filter for smoothing control or audio signals. 
 
@@ -125,7 +125,7 @@ A simple infinite impulse response low pass filter for smoothing control or audi
 
 
 
-### (Wavefolder)[https://sensorium.github.io/Mozzi/doc/html/class_wave_folder.html]
+### [Wavefolder](https://sensorium.github.io/Mozzi/doc/html/class_wave_folder.html)
 
 A simple wavefolder. 
 
