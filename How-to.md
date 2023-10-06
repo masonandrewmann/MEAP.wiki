@@ -23,7 +23,7 @@ Basics of controlling volume, including weird datatype tricks!
 ## [Upload audio samples to M.E.A.P.](https://github.com/masonandrewmann/M.E.A.P./wiki/Uploading-audio-samples)
 Upload audio to M.E.A.P. for playback and processing
 
-## [Use random variables](https://github.com/masonandrewmann/M.E.A.P./wiki/Useful-Mozzi-Modules)
+## [Use random variables](https://github.com/masonandrewmann/M.E.A.P./wiki/Using-random-variables)
 Generate random numbers, create distributions and use them to control our music
 
 ## [Time Events](https://github.com/masonandrewmann/M.E.A.P./wiki/Event-Timing)
