@@ -7,6 +7,9 @@ A basic reference sheet for coding in C++ designed for the absolute beginner
 ## [Make sense of the structure of a M.E.A.P. program](https://github.com/masonandrewmann/M.E.A.P./wiki/Basic-structure-of-a-M.E.A.P.--Program)
 Understand the functions and general coding structure that will be common to all M.E.A.P. programs
 
+## [Use the Mozzi library](https://github.com/masonandrewmann/M.E.A.P./wiki/Useful-Mozzi-Modules)
+Useful functions from the Mozzi audio library
+
 
 ## [Use the Serial Monitor](https://github.com/masonandrewmann/M.E.A.P./wiki/Serial-Monitor-Tutorial)
 The serial monitor is the M.E.A.P. board's most powerful debugging tool. It allows the board to send messages to a computer. We can use these messages to get a glimpse into the state of the program running within the board. We can use it to read the state of variables, see whether a button has been pressed, monitor the state of running algorithms and much more.
