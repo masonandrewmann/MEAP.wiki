@@ -1,4 +1,4 @@
-MOZZI Libaray Includes
+The following are a list of some of the more useful objects in the Mozzi library, including the module you need to include at the top of your code if you want to use that object. If you click on the name of each 
 
 
 
