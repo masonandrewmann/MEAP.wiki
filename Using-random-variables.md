@@ -3,7 +3,7 @@ The ESP32 has both a pseudorandom number generator and a random seed generator, 
 The default ESP32 random number generator function is very slow and may disrupt the audio rate, so the Mozzi library provides us with another random number generator that executes faster.
 
 The process for setting this up is as follows:
-- include the mozzi random library
+- include the mozzi random module
 - generate a random seed using ESP32 randomSeed() function.
 - generate a random number using ESP32 random() function
 - use this random number to seed the Mozzi random function: xorshiftSeed()
