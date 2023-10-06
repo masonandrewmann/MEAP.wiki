@@ -11,7 +11,7 @@ A wavetable oscillator to generate an audio or control signal.
 
 
 
-ADSR Envelope
+### ADSR Envelope
 A simple ADSR envelope generator.
 
 This implementation has separate update() and next() methods, where next() interpolates values between each update(). The "normal" way to use this would be with update() in updateControl(), where it calculates a new internal state each control step, and then next() is in updateAudio(), called much more often, where it interpolates between the control values. This also allows the ADSR updates to be made even more sparsely if desired, eg. every 3rd control update. 
@@ -22,7 +22,7 @@ This implementation has separate update() and next() methods, where next() inter
 
 
 
-Audio Delay
+### Audio Delay
 
 Audio delay line for comb filter, flange, chorus or short echo effects.
 
@@ -33,7 +33,7 @@ Audio delay line for comb filter, flange, chorus or short echo effects.
 
 
 
-Audio Delay Feedback
+### Audio Delay Feedback
 
 Audio delay line with feedback for comb filter, flange, chorus and short echo effects. 
 
@@ -44,7 +44,8 @@ Audio delay line with feedback for comb filter, flange, chorus and short echo ef
 
 
 
-Control Delay
+### Control Delay
+
 Control-rate delay line for delaying control signals. 
 
 For example, this could be used to produce echo-like effects using multiple instances of the same voice, when AudioDelay would be too short for an actual audio echo. This is in fact just a wrapper of the AudioDelay code. 
@@ -55,7 +56,8 @@ For example, this could be used to produce echo-like effects using multiple inst
 
 
 
-Event Delay
+### Event Delay
+
 A non-blocking replacement for Arduino's delay() function.
 
 EventDelay can be set() to a number of milliseconds, then after calling start(), ready() will return true when the time is up.
@@ -68,7 +70,7 @@ Alternatively, start(milliseconds) will call set() and start() together.
 
 
 
-Exponential Attack Decay Envelope
+### Exponential Attack Decay Envelope
 
 This produces a natural sounding envelope. It calculates a new value each time next() is called, which can be mapped to other parameters to change the amplitude or timbre of a sound. (Note: currently does not work at audio rate, only control rate)
 
@@ -77,12 +79,7 @@ This produces a natural sounding envelope. It calculates a new value each time n
 ```
 
 
-
-
-
-
-
-Line
+### Line
 
 For linear changes with a minimum of calculation at each step.
 
@@ -95,7 +92,7 @@ For instance, you can use Line to make an oscillator glide from one frequency to
 
 
 
-Multi Resonant Filter
+### Multi Resonant Filter
 
 A generic filter for audio signals that can produce lowpass, highpass, bandpass and notch outputs at runtime.
 
@@ -106,17 +103,7 @@ Behaves like ResonantFilter for setting the resonance and cutoff frequency. Like
 ```
 
 
-
-
-
-
-PDResonant
-```
-#include <PDResonant.h>
-```
-
-
-Sample
+### Sample
 
 Sample is like Oscil, it plays a wavetable.
 
@@ -128,7 +115,7 @@ However, Sample can be set to play once through only, with variable start and en
 
 
 
-Smooth
+### Smooth
 
 A simple infinite impulse response low pass filter for smoothing control or audio signals. 
 
@@ -138,7 +125,7 @@ A simple infinite impulse response low pass filter for smoothing control or audi
 
 
 
-Wavefolder
+### Wavefolder
 
 A simple wavefolder. 
 
