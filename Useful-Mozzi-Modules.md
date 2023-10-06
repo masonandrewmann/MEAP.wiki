@@ -3,7 +3,7 @@ MOZZI Libaray Includes
 
 
 
-Oscillator
+### Oscillator
 A wavetable oscillator to generate an audio or control signal.
 ```
 #include <Osc.h>
