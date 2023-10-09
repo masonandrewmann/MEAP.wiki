@@ -91,6 +91,8 @@ The Arduino IDE is now prepared to program ESP32 microcontrollers. (See also onl
 
 - With the USB cable plugged in, you can now select the serial port that the Arduino IDE uses to communicate with the board under Tools > Port. The port names can be cryptic and may change depending on your device so finding the correct port may involve some trial and error. One approach is to check the port menu with the USB cable unplugged and again with it plugged in to see which port was added. Once you think you have found the correct port, attempt to upload sample code as described below. If the upload doesn't work, you may need to try another port. (On my macbook the port is named "/dev/cu.usbserial-A85250BI")
 
+- NOTE: If you are having trouble getting the FTDI device to show up you may need to install FTDI drivers (most computers come with these installed by default but there is a chance they are missing). Follow [this tutorial](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/all) and install the drivers that correspond with your operating system.
+
 ### 5. Upload an example program to the M.E.A.P. board
 
 - Download and unzip the [M.E.A.P. code repository](https://github.com/masonandrewmann/M.E.A.P.) 
