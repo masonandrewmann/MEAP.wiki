@@ -55,3 +55,5 @@ For example, maybe we want the switch to change the pitch of an oscillator betwe
         }
         break;
 ```
+
+There may be a rare case where you want to refer to the value of the switches directly (ie. not just do something on a transition). You can access the values of the switches directly using the dipVals[] array and indexing between 0 and 7 for the switch numbers. To retrieve the value of Switch #1 use `dipVals[0]`, `dipVals[1]` for Switch #2 etc. The value will be 0 when the switch is up and 1 when the switch is down.
