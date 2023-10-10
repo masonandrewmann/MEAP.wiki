@@ -22,3 +22,14 @@ xorshiftSeed((long)random(1000));  // this line generates a random number using 
 Serial.println(xorshift96()); // this will generate one true random number and print it to the serial monitor
 }
 ```
+
+The random number generated above will be a random 32-bit integer, a very large number that will be difficult to deal with. The first step towards wrangling this number is to convert it into a more reasonable data-type, like 16 bits. By storing it in a variable with the datatype `uint16_t` the program will truncate the extra bits and we will have a random number in the range 0 to 65,535. We can then map this number into any range we want by using the [map()](https://www.arduino.cc/reference/en/language/functions/math/map/) function whose usage is described in the [volume control](https://github.com/masonandrewmann/M.E.A.P./wiki/Control-Volume) tutorial. For example, maybe we want to generate a note with a random pitch. We might set the lowest frequency we want to be 200Hz and the highest to be 2000Hz. The following lines of code will generate a random frequency within that range and use it to set the frequency of an oscillator.
+
+```
+uint16_t myRandom = xorshift96(); // generates a random number and converts it to a 16 bit unsigned int
+
+myRandom = map(myRandom, 0, 65535, 200, 2000); // maps random number to range 200 -> 2000
+
+mySine.setFreq(myRandom); // sets frequency of oscillator using mapped random number
+
+```
