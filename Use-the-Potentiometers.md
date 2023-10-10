@@ -8,6 +8,13 @@ If you want to use the potentiometers, be sure that the readPots() function from
 readPots();
 ```
 
+Also be sure that the potVals[] array is declared at the top of your code.
+```
+int potVals[] = {0, 0};
+```
+
+All of this is taken care of in the MEAP_Hardware_Test program.
+
 This function will continuously read the value of the potentiometers and store the results within the potVals[] array.
 
 If you want to use the values of the potentiometers, you just need to retrieve the values from these arrays:
