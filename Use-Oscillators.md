@@ -101,7 +101,7 @@ int updateAudio(){
 }
 ```
 
-Some of the more useful wavetables we can use:
+Some of the more useful wavetables Mozzi includes for us:
 
 ```
 #include <tables/sin8192_int8.h> // loads sine wavetable
