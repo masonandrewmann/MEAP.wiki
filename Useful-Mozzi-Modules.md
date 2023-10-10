@@ -133,3 +133,12 @@ A simple wavefolder.
 #include <WaveFolder.h>
 ```
 
+### Random Number generator
+
+Fast random number generator functions.
+
+These replace Arduino random() which is so slow it can stop your audio. They can even be used to generate audio noise. 
+
+```
+#include <mozzi_rand.h>
+```
