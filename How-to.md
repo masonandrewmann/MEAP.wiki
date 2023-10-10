@@ -29,4 +29,7 @@ Generate random numbers, create distributions and use them to control our music
 ## [Time Events](https://github.com/masonandrewmann/M.E.A.P./wiki/Event-Timing)
 How to make events occur at specific points in time. Delays, sequencing etc.
 
+## [Use the Potentiometers](https://github.com/masonandrewmann/M.E.A.P./wiki/Use-the-Potentiometers)
+How to read values from the potentiometers and use them to control your program.
+
 
