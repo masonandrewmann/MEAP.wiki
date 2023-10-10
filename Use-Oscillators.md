@@ -101,17 +101,36 @@ int updateAudio(){
 }
 ```
 
-Some of the more useful wavetables Mozzi includes for us:
+Some of the more useful wavetables Mozzi includes for us (and an example of creating an oscillator for each):
 
 ```
 #include <tables/sin8192_int8.h> // loads sine wavetable
+Oscil<SIN8192_NUM_CELLS, AUDIO_RATE> mySine(SIN8192_DATA);
+
+
 #include <tables/saw8192_int8.h> // loads saw wavetable
+Oscil<SAW8192_NUM_CELLS, AUDIO_RATE> mySaw(SAW8192_DATA);
+
+
 #include <tables/triangle_warm8192_int8.h> // loads triangle wavetable
+Oscil<TRIANGLE_WARM8192_NUM_CELLS, AUDIO_RATE> myTri(TRIANGLE_WARM8192_DATA);
+
+
 #include <tables/smoothsquare8192_int8.h> // loads square wavetable
+Oscil<SMOOTHSQUARE8192_NUM_CELLS, AUDIO_RATE> mySquare(SMOOTHSQUARE8192_DATA);
+
+
 
 #include <tables/brownnoise8192_int8.h> // loads brown noise wavetable
+Oscil<BROWNNOISE8192_NUM_CELLS, AUDIO_RATE> myBrownNoise(BROWNNOISE8192_DATA);
+
+
 #include <tables/pinknoise8192_int8.h> // loads pink noise wavetable
+Oscil<PINKNOISE8192_NUM_CELLS, AUDIO_RATE> myPinkNoise(PINKNOISE8192_DATA);
+
+
 #include <tables/whitenoise8192_int8.h> // loads white noise wavetable
+Oscil<WHITENOISE8192_NUM_CELLS, AUDIO_RATE> myWhiteNoise(WHITENOISE8192_DATA);
 
 
 ```
