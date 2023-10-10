@@ -100,3 +100,18 @@ int updateAudio(){
   return MonoOutput::from8Bit(mySine.next());
 }
 ```
+
+Some of the more useful wavetables we can use:
+
+```
+#include <tables/sin8192_int8.h> // loads sine wavetable
+#include <tables/saw8192_int8.h> // loads saw wavetable
+#include <tables/triangle_warm8192_int8.h> // loads triangle wavetable
+#include <tables/smoothsquare8192_int8.h> // loads square wavetable
+
+#include <tables/brownnoise8192_int8.h> // loads brown noise wavetable
+#include <tables/pinknoise8192_int8.h> // loads pink noise wavetable
+#include <tables/whitenoise8192_int8.h> // loads white noise wavetable
+
+
+```
