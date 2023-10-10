@@ -1,9 +1,26 @@
 The M.E.A.P. board has a package of 8 dip switches in the blue switch box near the power jack.
 
-They are labelled as Switche #1 on the left through Switch #8 on the right
+They are labelled as Switch #1 on the left through Switch #8 on the right
 
 If you want to use the DIP switches, be sure that the readDIP() function from MEAP_Hardware_Test is included at the bottom of your program and that it is called within updateControl() by including the following line:
 
 ```
 readDip();
 ```
+
+Also be sure that the Mux library is included and the relevant variables are defined at the top of your code (shown below)
+
+```
+#include <Mux.h>
+
+using namespace admux;
+
+
+// variables for DIP switches
+Mux mux(Pin(34, INPUT, PinType::Digital), Pinset(16, 17, 12));
+int dipPins[] = {5, 6, 7, 4, 3, 0, 2, 1};
+int dipVals[] = {0, 0, 0, 0, 0, 0, 0, 0};
+int prevDipVals[] = {0, 0, 0, 0, 0, 0, 0, 0};
+```
+
+All of this is done in the MEAP_Hardware_Test example so it is usually best to just use that program as a template.
