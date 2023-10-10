@@ -20,3 +20,24 @@ int val2 = potVals[1]; // retrieving the value of Pot #2 and storing it in an ar
 
 
 Once you have retrieved this number, it is time to do something with it. The number will be a value between 0 when the pot is turned fully counter-clockwise and 4095 when it is turned fully clockwise. In most cases we will want to translate these numbers to a different range. For example we may want this pot to control the pitch of an oscillator from 100Hz when turned fully counterclockwise to 1000Hz when turned fully clockwise. Luckily there is a convenient arduino function called **map()** that will take care of this for us!
+
+This function takes in a number in one range, translates it to another range and returns the result.
+
+The map() function has 5 arguments. 
+
+```
+map(in_val, in_min, in_max, out_min, out_max)
+```
+
+The first argument is the value that we want to map to another range. In our case this will typically be the output value of our potentiometer; potVals[0] or potVals[1].
+
+The second and third arguments are the minimum and maximum values of the input range. When using this function with potentiometers, these values will almost always be 0 and 4095 respectively.
+
+The fourth and fifth arguments are the minumum and maximum values of the desired output range. In our example scenario the minumum value will be 100 and the maximum will be 1000.
+
+The function will return a number in this new range. The following line of code will map the raw output from Pot #1 to be within a range of 100 to 1000. It then uses the result to control the frequency of an oscillator.
+
+```
+int myFreq = map(potVals[0], 0, 4095, 100, 1000);
+mySine.setFreq(myFreq);
+```
