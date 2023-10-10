@@ -24,3 +24,16 @@ int prevDipVals[] = {0, 0, 0, 0, 0, 0, 0, 0};
 ```
 
 All of this is done in the MEAP_Hardware_Test example so it is usually best to just use that program as a template.
+
+The readDip() is designed to be edited by the user. If you want something to occur when a switch is moved you can simply add that code to the readDip() function in the location corresponding to the DIP switch you want to move. The meat of the function consists of 8 blocks that look like the following.
+```
+      case 0:
+        if (dipVals[i] != prevDipVals[i]){
+          if(!dipVals[i]){
+            Serial.println("DIP 1 up");
+          } else {
+            Serial.println("DIP 1 down");
+          }
+        }
+        break;
+```
