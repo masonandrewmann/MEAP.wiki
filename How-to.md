@@ -30,6 +30,11 @@ Generate random numbers, create distributions and use them to control our music
 How to make events occur at specific points in time. Delays, sequencing etc.
 
 ## [Use the Potentiometers](https://github.com/masonandrewmann/M.E.A.P./wiki/Use-the-Potentiometers)
-How to read values from the potentiometers and use them to control your program.
+How to read values from the potentiometers and use them to control your program. Useful for controlling continuous values such as frequency, amplitude, modulation amount etc.
 
+## [Use the DIP Switches](https://github.com/masonandrewmann/M.E.A.P./wiki/Use-the-DIP-switches)
+How to read the state of the DIP switches and use them to control your program. Useful for setting aspects of your program that don't need to be changed very often, such as oscillator wavetables, choosing algorithms, choosing samples, etc.
+
+## [Use the Touch Pads]()
+How to read the touch pads and use them to control your program. Useful for triggering changes in a performance. You could use it as a keyboard, sample pads, glitch activators or anything else you want fast control over.
 
