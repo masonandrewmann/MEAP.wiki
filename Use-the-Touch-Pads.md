@@ -1,7 +1,7 @@
 The M.E.A.P. board has a 8 capacitive touch pads on the touch breakout board.
 
 They are numbered as follows.
-
+```
   _____    _____    _____    _____  
  /     \  /     \  /     \  /     \ 
 |   0   ||   1   ||   2   ||   3   |
@@ -10,6 +10,7 @@ They are numbered as follows.
  /     \  /     \  /     \  /     \ 
 |   4   ||   5   ||   6   ||   7   |
  \_____/  \_____/  \_____/  \_____/ 
+```
 
 If you want to use the DIP switches, be sure that the readDIP() function from MEAP_Hardware_Test is included at the bottom of your program and that it is called within updateControl() by including the following line:
 
