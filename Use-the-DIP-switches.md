@@ -40,3 +40,18 @@ The readDip() is designed to be edited by the user. If you want something to occ
 
 If you want something to occur when the switch is moved to the "up" position, add that code after the `Serial.println("DIP 1 up");` line, while if you want something to occur when the switch is moved to the "down" position, add that code after the `Serial.println("DIP 1 down");` line.
 
+For example, maybe we want the switch to change the pitch of an oscillator between A4 when in the bottom position, and A5 when in the top position. The code to accomplish this will be as follows.
+
+```
+      case 0:
+        if (dipVals[i] != prevDipVals[i]){
+          if(!dipVals[i]){
+            Serial.println("DIP 1 up");
+            mySine.setFreq(880); // sets oscillator freq to 880 Hz (A5) when switch is moved up.
+          } else {
+            Serial.println("DIP 1 down");
+            mySine.setFreq(440); // sets oscillator freq to 440 Hz (A4) when switch is moved down.
+          }
+        }
+        break;
+```
