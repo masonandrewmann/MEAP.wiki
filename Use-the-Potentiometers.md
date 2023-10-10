@@ -41,3 +41,5 @@ The function will return a number in this new range. The following line of code 
 int myFreq = map(potVals[0], 0, 4095, 100, 1000);
 mySine.setFreq(myFreq);
 ```
+
+NOTE: The map function only deals with integers, giving decimal values to the function or expecting decimal results (such as setting the output range between 0 and 1) will likely give unexpected results.
