@@ -26,7 +26,7 @@ int val2 = potVals[1]; // retrieving the value of Pot #2 and storing it in an ar
 ```
 
 
-Once you have retrieved this number, it is time to do something with it. The number will be a value between 0 when the pot is turned fully counter-clockwise and 4095 when it is turned fully clockwise. In most cases we will want to translate these numbers to a different range. For example we may want this pot to control the pitch of an oscillator from 100Hz when turned fully counterclockwise to 1000Hz when turned fully clockwise. Luckily there is a convenient arduino function called **map()** that will take care of this for us!
+Once you have retrieved this number, it is time to do something with it. The number will be a value between 0 when the pot is turned fully counter-clockwise and 4095 when it is turned fully clockwise. In most cases we will want to translate these numbers to a different range. For example we may want this pot to control the pitch of an oscillator from 100Hz when turned fully counterclockwise to 1000Hz when turned fully clockwise. Luckily there is a convenient arduino function called **map()** ([documented in the arduino API here](https://www.arduino.cc/reference/en/language/functions/math/map/))that will take care of this for us!
 
 This function takes in a number in one range, translates it to another range and returns the result.
 
