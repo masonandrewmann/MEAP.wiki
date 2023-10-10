@@ -13,7 +13,7 @@ Also be sure that the potVals[] array is declared at the top of your code.
 int potVals[] = {0, 0};
 ```
 
-All of this is taken care of in the MEAP_Hardware_Test program.
+All of this is done in the MEAP_Hardware_Test example so it is usually best to just use that program as a template.
 
 This function will continuously read the value of the potentiometers and store the results within the potVals[] array.
 
