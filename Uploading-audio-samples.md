@@ -5,7 +5,7 @@ The easiest way to upload audio samples to M.E.A.P. is to convert them to a form
 - First find a sample you want to upload to your M.E.A.P. board. Note that the board has limited memory and can only store short samples. If you try to upload too large of a sample, the Arduino IDE will give you an error when you try to upload your program.
 
 - Use Audacity to convert your sample to the correct format
-  - Open sample in Audacity
+  - Open sample in [Audacity](https://www.audacityteam.org/)
   - Change your project sample rate to 16384Hz. In version 3.3.3 go to Audacity > Preferences and click on the Audio Settings sub-menu. Click on the Project Sample Rate menu and select Other...  In the text box to the right, type in 16384.
   - Export your file in raw 8-bit PCM format. Click File > Export > Export Audio. Under file type menu, select "Other uncompressed files". Under header, choose "RAW (header-less)". And under Encoding, choose "Signed 8-bit PCM"
   - Name your file with ".raw" extension. For example: "Cmaj7.raw"
