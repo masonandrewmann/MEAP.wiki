@@ -6,6 +6,8 @@ The easiest way to upload audio samples to M.E.A.P. is to convert them to a form
 
 - Use Audacity to convert your sample to the correct format
   - Open sample in [Audacity](https://www.audacityteam.org/)
+  - If your file is stereo, convert to mono
+    - Tracks > Mix > Mix Stereo Down to Mono
   - Change your project sample rate to 16384Hz. In version 3.3.3 go to Audacity > Preferences and click on the Audio Settings sub-menu. Click on the Project Sample Rate menu and select Other...  In the text box to the right, type in 16384.
   - Export your file in raw 8-bit PCM format. Click File > Export > Export Audio. Under file type menu, select "Other uncompressed files". Under header, choose "RAW (header-less)". And under Encoding, choose "Signed 8-bit PCM"
   - Name your file with ".raw" extension. For example: "Cmaj7.raw"
