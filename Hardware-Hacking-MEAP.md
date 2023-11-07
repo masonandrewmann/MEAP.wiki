@@ -18,7 +18,7 @@ One the pad-swap has taken place, you can use the multiplexer pads as extra inpu
 
 ![auxMux](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/1b640545-7949-4c26-90b3-2bf62a7938d9)
 
-The multiplexer can easily be used with all analog (varying voltage between 0v and 3.3v) or digital (either 0v or 3.3v) signals. The following two blocks of code show how this can be done.
+The following is an example of code to read analog signals (varying between 0v and 3.3v) from the multiplexer. It reads all 8 inputs and stores them in the array auxVals[]. Refer to the labels next to each pin on the circuit board for that pin's location in the array, note that they are not in numerical order. For example, if you wanted to use the value of the bottom-most pin, you would use `auxVals[3]`
 
 ```
 
