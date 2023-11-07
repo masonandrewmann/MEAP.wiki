@@ -190,6 +190,8 @@ Also note that the ESP32 is a 3.3V device. Many sensors designed for the Arduino
 
 As far as software, the code for each sensor will be different. Many sensors have custom libraries associated with them that will make it easier to get interact with them. If you buy a sensor from Adafruit or Sparkfun, there will likely be a tutorial with code for how to use the sensor linked on the page you purchase it from.
 
+Also be aware that in some cases the ESP32 handles I2C differently from standard Arduino boards. An overview of the ESP32 I2C specification is [here](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/i2c.html)
+
 
 # Stereo Output 
 
