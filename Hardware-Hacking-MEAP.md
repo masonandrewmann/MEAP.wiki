@@ -197,10 +197,19 @@ Once you have hooked up a second jack for your right line out, there are some sl
 
 Firstly, you will need to change a Mozzi configuration file to tell the library that you will be using stereo instead of mono. Every time you switch back and forth you will need to edit this file.
 
-The file you need to modify is called 'mozzi_config.h' and is located in the same directory as the file you edited in [Step 2 of installation](https://github.com/masonandrewmann/M.E.A.P./wiki#2-install-mozzi-library)
+The file you need to modify is called `mozzi_config.h` and is located in the same directory as the file you edited in [Step 2 of installation](https://github.com/masonandrewmann/M.E.A.P./wiki#2-install-mozzi-library)
 
 Likely something like the following file-path: `Documents > Arduino > libraries > Mozzi-master`
 
+Open the file in your text editor of choice and locate the following pair of lines near the bottom of the file.
 
+```
 #define AUDIO_CHANNELS MONO
 //#define AUDIO_CHANNELS STEREO
+```
+
+If you want to use stereo output, you will just need to switch which of those lines is commented out to the following:
+```
+//#define AUDIO_CHANNELS MONO
+#define AUDIO_CHANNELS STEREO
+```
