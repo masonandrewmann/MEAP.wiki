@@ -2,7 +2,7 @@
 
 In the top left of the MEAP Board is a row of holes that were added for an abandoned SD card slot. These pins will not work for an SD card but several of them can be repurposed as general purpose digital input/output pins.
 
-![gpio](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/2f54b2c3-5177-4a5e-8a9b-fc1a6910703f)
+![gpiofff](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/d19d8175-e02b-4fa4-8242-77e7564ba5bf)
 
 
 
