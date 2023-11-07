@@ -1,1 +1,18 @@
-h
+# Extra GPIO Pins
+
+In the top left of the MEAP Board is a row of holes that were added for an abandoned SD card slot. These pins will not work for an SD card but several of them can be repurposed as general purpose digital input/output pins.
+
+
+
+
+# Auxiliary Multiplexer Inputs
+
+In the bottom right of the MEAP board is a row of holes that connect to a CD4051 multiplexer which allows you to read eight more inputs to your board. These inputs can be analog or digital meaning you could connect buttons, potentiometers or any device that outputs a voltage between 0 and 3.3V to these inputs.
+
+NOTE: Unfortunately the ESP32 has a limited number of analog pins. To allow this auxiliary multiplexer to connect to the board we need to sacrifice one of the touch pads on the capacitive touch board. To make use of the multiplexer inputs you will need to desolder the pad that connects Pad #7 to the ESP32 and solder the pad that connects the multiplexer to the board. These pads are labelled T9 and A_mux respectively and are located in the top left corner of the board just above the touch pad cable connector. 
+
+
+# I2C Port
+
+
+# Stereo Output 
