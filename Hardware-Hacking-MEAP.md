@@ -181,3 +181,26 @@ void readAuxDigital(){
 
 
 # Stereo Output 
+
+The MEAP board is by default a mono device; a single audio channel is sent to the internal speaker and that same channel is sent to the 1/4" line output. Both the Mozzi library and the MEAP board however do contain the capabilities of outputting stereo audio.
+
+### Hardware for stereo
+
+At the top of your board are two pairs of pins labelled L and R. These are your stereo line outputs. By default L is connected to the built-in 1/4" jack and R is left disconnected. If you want to access the R signal, all you need to do is solder another jack onto the two R pins. Note that the top pin (the circular one with the white box around it) is the ground pin, while the pin below it (the square pin with the white bottom right corner) is the signal pin. On a jack you would typically solder the ground pin to the sleeve connector and the signal pin to the tip connector.
+
+![Stereo](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/56307b65-2fc0-4114-8839-6cc94075f13b)
+
+
+### Software for stereo
+
+Once you have hooked up a second jack for your right line out, there are some slight changes to make in your software environment.
+
+Firstly, you will need to change a Mozzi configuration file to tell the library that you will be using stereo instead of mono. Every time you switch back and forth you will need to edit this file.
+
+The file you need to modify is called 'mozzi_config.h' and is located in the same directory as the file you edited in [Step 2 of installation](https://github.com/masonandrewmann/M.E.A.P./wiki#2-install-mozzi-library)
+
+Likely something like the following file-path: `Documents > Arduino > libraries > Mozzi-master`
+
+
+#define AUDIO_CHANNELS MONO
+//#define AUDIO_CHANNELS STEREO
