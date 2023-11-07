@@ -4,7 +4,7 @@ In the top left of the MEAP Board is a row of holes that were added for an aband
 
 ![gpiofff](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/d19d8175-e02b-4fa4-8242-77e7564ba5bf)
 
-You can use pins 5, 23 and 18 as inputs as follows:
+### You can use pins 5, 23 and 18 as inputs as follows:
 
 1. Define the pin as an input in your setup() function:
 ```
@@ -17,7 +17,7 @@ int myVal = digitalRead(5); //reads the signal on pin 5: result will be 1 (or HI
 ```
 
 
-You can use pins 5, 23 and 18 as outputs as follows:
+### You can use pins 5, 23 and 18 as outputs as follows:
 
 1. Define the pin as an output in your setup() function:
 ```
@@ -44,6 +44,8 @@ One the pad-swap has taken place, you can use the multiplexer pads as extra inpu
 
 ![auxMux](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/1b640545-7949-4c26-90b3-2bf62a7938d9)
 
+### Analog Multiplexer
+
 The following is an example of code to read analog signals (varying between 0v and 3.3v) from the multiplexer. It reads all 8 inputs and stores them in the array auxVals[]. Refer to the labels next to each pin on the circuit board for that pin's location in the array, note that they are not in numerical order. For example, if you wanted to retrieve the value of the bottom-most pin, you would use `auxVals[3]`
 
 ```
@@ -67,6 +69,8 @@ void readAux(){
   }
 }
 ```
+
+### Digital Multiplexer
 
 If, instead of connecting analog signals to the multiplexer, we wanted to connect digital signals (either 0 or 3.3v) such as extra buttons or switches, the following approach might be useful. This approach is similar to how we read the dip switches or touch pads; it defines a function with editable blocks of code that execute whenever a signal goes high or low.
 
