@@ -4,6 +4,20 @@ In the top left of the MEAP Board is a row of holes that were added for an aband
 
 ![gpiofff](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/d19d8175-e02b-4fa4-8242-77e7564ba5bf)
 
+You can use pins 5, 23 and 18 as inputs as follows:
+
+1. Define the pins as inputs in your setup() function:
+```
+pinMode(5, INPUT); // configures pin 5 to be an input pin
+```
+
+2. Read the pins in your updateControl() function:
+```
+int myVal = digitalRead(5); //reads the signal on pin 5: result will be 1 (or HIGH) when 3.3V is present and 0 (or LOW) when 0V is present
+```
+
+
+
 
 
 # Auxiliary Multiplexer Inputs
