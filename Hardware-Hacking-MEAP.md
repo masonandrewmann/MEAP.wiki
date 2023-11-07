@@ -15,8 +15,33 @@ NOTE: Unfortunately the ESP32 has a limited number of analog pins. To allow this
 ![muxPad](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/f6da0e3b-0c4d-450b-92c1-a86221efc392)
 
 One the pad-swap has taken place, you can use the multiplexer pads as extra inputs and solder whatever you want on to them.
+
 ![auxMux](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/1b640545-7949-4c26-90b3-2bf62a7938d9)
 
+The multiplexer can easily be used with all analog (varying voltage between 0v and 3.3v) or digital (either 0v or 3.3v) signals. The following two blocks of code show how this can be done.
+
+```
+
+// -----THESE LINES SHOULD BE PLACED AT THE TOP OF YOUR CODE NEAR THE OTHER MUX DEFINITION-------
+Mux aux(Pin(32, INPUT, PinType::Analog), Pinset(16, 17, 12)); // this creates a new multiplexer object and tells your program which pins it is connected to
+int auxVals[] = {0, 0, 0, 0, 0, 0, 0, 0}; // an array to store the value of each multiplexer input
+
+
+// -----THIS LINE SHOULD BE PLACED AT THE TOP OF YOUR updateControl() FUNCTION----
+readAux();
+
+
+// -----THIS FUNCTION SHOULD BE PLACED AT THE BOTTOM OF YOUR CODE, BELOW THE readPots() FUNCTION
+
+void readAux(){
+  //Read DIP values using mux
+  for (int i = 0; i < 8; i++) {
+    aux.read(i); //read once and throw away result (for reliability)
+    aux.read(i);
+    auxVals[i] = aux.read(i);
+  }
+}
+```
 
 
 # I2C Port
