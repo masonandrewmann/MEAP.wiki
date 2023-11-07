@@ -6,7 +6,7 @@ In the top left of the MEAP Board is a row of holes that were added for an aband
 
 You can use pins 5, 23 and 18 as inputs as follows:
 
-1. Define the pins as inputs in your setup() function:
+1. Define the pin as an input in your setup() function:
 ```
 pinMode(5, INPUT); // configures pin 5 to be an input pin
 ```
@@ -17,6 +17,18 @@ int myVal = digitalRead(5); //reads the signal on pin 5: result will be 1 (or HI
 ```
 
 
+You can use pins 5, 23 and 18 as outputs as follows:
+
+1. Define the pin as an output in your setup() function:
+```
+pinMode(5, OUTPUT); // configures pin 5 to be an output pin
+```
+
+2. Set the pin to output either 0V or 3.3V in your updateControl() function (or elsewhere in your code)
+```
+digitalWrite(5, HIGH); // sets pin 5 to output 3.3V
+digitalWrite(5, LOW); // sets pin 5 to output 0V
+```
 
 
 
