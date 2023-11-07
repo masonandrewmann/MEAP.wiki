@@ -18,12 +18,11 @@ One the pad-swap has taken place, you can use the multiplexer pads as extra inpu
 
 ![auxMux](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/1b640545-7949-4c26-90b3-2bf62a7938d9)
 
-The following is an example of code to read analog signals (varying between 0v and 3.3v) from the multiplexer. It reads all 8 inputs and stores them in the array auxVals[]. Refer to the labels next to each pin on the circuit board for that pin's location in the array, note that they are not in numerical order. For example, if you wanted to use the value of the bottom-most pin, you would use `auxVals[3]`
+The following is an example of code to read analog signals (varying between 0v and 3.3v) from the multiplexer. It reads all 8 inputs and stores them in the array auxVals[]. Refer to the labels next to each pin on the circuit board for that pin's location in the array, note that they are not in numerical order. For example, if you wanted to retrieve the value of the bottom-most pin, you would use `auxVals[3]`
 
 ```
-
 // -----THESE LINES SHOULD BE PLACED AT THE TOP OF YOUR CODE NEAR THE OTHER MUX DEFINITION-------
-Mux aux(Pin(32, INPUT, PinType::Analog), Pinset(16, 17, 12)); // this creates a new multiplexer object and tells your program which pins it is connected to
+Mux aux(Pin(32, INPUT, PinType::Analog), Pinset(16, 17, 12)); // this creates a new multiplexer object, tells your program which pins it is connected to, and specifies that it is being read as an analog signal
 int auxVals[] = {0, 0, 0, 0, 0, 0, 0, 0}; // an array to store the value of each multiplexer input
 
 
@@ -39,6 +38,110 @@ void readAux(){
     aux.read(i); //read once and throw away result (for reliability)
     aux.read(i);
     auxVals[i] = aux.read(i);
+  }
+}
+```
+
+If, instead of connecting analog signals to the multiplexer, we wanted to connect digital signals (either 0 or 3.3v) such as extra buttons or switches, the following approach might be useful. This approach is similar to how we read the dip switches or touch pads; it defines a function with editable blocks of code that execute whenever a signal goes high or low.
+
+```
+
+// -----THESE LINES SHOULD BE PLACED AT THE TOP OF YOUR CODE NEAR THE OTHER MUX DEFINITION-------
+Mux aux(Pin(32, INPUT, PinType::Digital), Pinset(16, 17, 12)); // this creates a new multiplexer object, tells your program which pins it is connected to, and specifies that it is being read as a digital signal
+int auxVals[] = {0, 0, 0, 0, 0, 0, 0, 0}; // an array to store the value of each multiplexer input
+int prevAuxVals[] = {0, 0, 0, 0, 0, 0, 0, 0};
+
+
+// -----THIS LINE SHOULD BE PLACED AT THE TOP OF YOUR updateControl() FUNCTION----
+readAuxDigital();
+
+
+// -----THIS FUNCTION SHOULD BE PLACED AT THE BOTTOM OF YOUR CODE, BELOW THE readPots() FUNCTION
+void readAuxDigital(){
+  //Read Aux values using mux
+  for (int i = 0; i < 8; i++) {
+    aux.read(i); //read once and throw away result (for reliability)
+    aux.read(i);
+    auxVals[i] = aux.read(i);
+  }
+
+  //Check if any switches changed position
+  for (int i = 0; i < 8; i++){
+    switch(i){
+      case 0:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 0 HIGH");
+          } else {
+            Serial.println("Aux 0 LOW");
+          }
+        }
+        break;
+      case 1:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 1 HIGH");
+          } else {
+            Serial.println("Aux 1 LOW");
+          }
+        }
+        break;
+      case 2:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 2 HIGH");
+          } else {
+            Serial.println("Aux 2 LOW");
+          }
+        }
+        break;
+      case 3:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 3 HIGH");
+          } else {
+            Serial.println("Aux 3 LOW");
+          }
+        }
+        break;
+      case 4:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 4 HIGH");
+          } else {
+            Serial.println("Aux 4 LOW");
+          }
+        }
+        break;
+      case 5:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 5 HIGH");
+          } else {
+            Serial.println("Aux 5 LOW");
+          }
+        }
+        break;
+      case 6:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 6 HIGH");
+          } else {
+            Serial.println("Aux 6 LOW");
+          }
+        }
+        break;
+      case 7:
+        if (auxVals[i] != prevAuxVals[i]){
+          if(auxVals[i]){
+            Serial.println("Aux 7 HIGH");
+          } else {
+            Serial.println("Aux 7 LOW");
+          }
+        }
+        break;   
+    }
+    prevAuxVals[i] = auxVals[i]; // update prevAuxVals array
   }
 }
 ```
