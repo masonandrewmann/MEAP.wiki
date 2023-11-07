@@ -38,5 +38,7 @@ Generate random numbers, create distributions and use them to control our music
 ## [Time Events](https://github.com/masonandrewmann/M.E.A.P./wiki/Event-Timing)
 How to make events occur at specific points in time. Delays, sequencing etc.
 
+## [Hardware Hacking MEAP](https://github.com/masonandrewmann/M.E.A.P./wiki/Hardware-Hacking-MEAP)
+Adding extra hardware to your board.
 
 
