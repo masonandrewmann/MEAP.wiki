@@ -214,4 +214,9 @@ If you want to use stereo output, you will just need to switch which of those li
 #define AUDIO_CHANNELS STEREO
 ```
 
-Once you have configured for stereo output, now within your program you must send a signal to both outputs. Within your updateAudio() function rather than using a MonoOutput return you will use a (StereoOutput return)[https://sensorium.github.io/Mozzi/doc/html/struct_stereo_output.html#a21de1439b838982ab5cb6663bef94498]
+Once you have configured for stereo output, now within your program you must send a signal to both outputs. Within your updateAudio() function rather than using a MonoOutput return you will use a [StereoOutput return](https://sensorium.github.io/Mozzi/doc/html/struct_stereo_output.html#a21de1439b838982ab5cb6663bef94498). These functions look the same as the MonoOutput function with an extra argument. 
+
+For example, the following line would send osc1 to the left output and osc2 to the right output.
+```
+return StereoOutput::from8Bit(osc1.next(), osc2.next());
+```
