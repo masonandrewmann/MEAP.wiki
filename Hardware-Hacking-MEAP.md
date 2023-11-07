@@ -179,6 +179,17 @@ void readAuxDigital(){
 
 # I2C Port
 
+[I2C is a 2-pin serial communication protocol](https://www.wikiwand.com/en/I%C2%B2C) that many sensors can use to communicate with microcontrollers. At the top of the MEAP board is a pair of pins that connect to the I2C SDA (data) and SCL (clock) pins on the ESP32. If you want to connect an I2C compatible sensor to MEAP, you will simply need to solder these pins to the SDA and SCL pins on your sensor (in addition to 3.3V, GND and any other connections that specific sensors may need).
+
+![I2C](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/25d7bb77-5985-4f0c-a1c6-e67950027df3)
+
+
+Note that the top pin (the circular one with the white box around it) is the SCL pin, while the pin below it (the square pin with the white bottom right corner) is the SDA pin.
+
+Also note that the ESP32 is a 3.3V device. Many sensors designed for the Arduino environment are meant to interact with 5V devices (which most Arduino boards are) so you will need to double check that the sensor you are using is 3.3V (or 3V) compatible.
+
+As far as software, the code for each sensor will be different. Many sensors have custom libraries associated with them that will make it easier to get interact with them. If you buy a sensor from Adafruit or Sparkfun, there will likely be a tutorial with code for how to use the sensor linked on the page you purchase it from.
+
 
 # Stereo Output 
 
