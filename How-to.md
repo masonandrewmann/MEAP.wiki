@@ -41,4 +41,7 @@ How to make events occur at specific points in time. Delays, sequencing etc.
 ## [Hardware Hacking MEAP](https://github.com/masonandrewmann/M.E.A.P./wiki/Hardware-Hacking-MEAP)
 Adding extra hardware to your board.
 
+## [ImC (Inter-meap Communication](https://github.com/masonandrewmann/M.E.A.P./wiki/Hardware-Hacking-MEAP)
+Getting MEAPs to talk to each other
+
 
