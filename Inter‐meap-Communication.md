@@ -34,7 +34,7 @@ EventDelay imc1Delay;
 
 EventDelay noteClock;
 ```
-Some lines in setup:
+Some lines in setup() as well:
 
 ```
   pinMode(imc0Pin, OUTPUT);
