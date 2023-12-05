@@ -36,7 +36,7 @@ digitalWrite(5, LOW); // sets pin 5 to output 0V
 
 In the bottom right of the MEAP board is a row of holes that connect to a CD4051 multiplexer which allows you to read eight more inputs to your board. These inputs can be analog or digital meaning you could connect buttons, potentiometers or any device that outputs a voltage between 0 and 3.3V to these inputs.
 
-NOTE: Unfortunately the ESP32 has a limited number of analog pins. To allow this auxiliary multiplexer to connect to the board we need to sacrifice one of the touch pads on the capacitive touch board. YOU CANNOT USE BOTH PAD #7 AND THE AUXILIARY MULTIPLEXER SIMULTANEOUSLY. To make use of the multiplexer inputs you will need to desolder the pad that connects Pad #7 to the ESP32 and solder the pad that connects the multiplexer to the board. These pads are labelled T9 and A_mux respectively and are located in the top left corner of the board just above the touch pad cable connector. 
+NOTE: Unfortunately the ESP32 has a limited number of analog pins. To allow this auxiliary multiplexer to connect to the board we need to sacrifice one of the touch pads on the capacitive touch board. YOU CANNOT USE BOTH PAD #3 AND THE AUXILIARY MULTIPLEXER SIMULTANEOUSLY. To make use of the multiplexer inputs you will need to desolder the pad that connects Pad #3 to the ESP32 and solder the pad that connects the multiplexer to the board. These pads are labelled T9 and A_mux respectively and are located in the top left corner of the board just above the touch pad cable connector. 
 
 ![muxPad](https://github.com/masonandrewmann/M.E.A.P./assets/46476550/f6da0e3b-0c4d-450b-92c1-a86221efc392)
 
