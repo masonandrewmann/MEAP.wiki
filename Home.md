@@ -1,1 +1,1 @@
-(Old Homepage)[https://github.com/masonandrewmann/M.E.A.P./wiki/Old-MEAP-Homepage]
+[Old Homepage](https://github.com/masonandrewmann/M.E.A.P./wiki/Old-MEAP-Homepage)
